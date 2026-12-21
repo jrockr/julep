@@ -1,5 +1,8 @@
 use clap::{Parser, Subcommand, ValueEnum};
 
+mod gui;
+mod pages;
+
 /// Julep - a Mac-inspired desktop toolbox for Linux Mint.
 #[derive(Parser)]
 #[command(name = "julep", version, about, long_about = None)]
@@ -44,26 +47,32 @@ enum ThemeMode {
     Light,
 }
 
-fn main() {
+fn main() -> gtk::glib::ExitCode {
     let cli = Cli::parse();
     match cli.command {
-        None => {
-            // The GUI lands in the next phase; the CLI is always available.
-            println!("julep: GUI not built yet - run `julep --help` for CLI commands");
+        None => gui::run(),
+        Some(command) => {
+            handle_cli(command);
+            gtk::glib::ExitCode::SUCCESS
         }
-        Some(Command::Theme { mode }) => match mode {
+    }
+}
+
+fn handle_cli(command: Command) {
+    match command {
+        Command::Theme { mode } => match mode {
             Some(ThemeMode::Dark) => println!("theme: dark (not implemented yet)"),
             Some(ThemeMode::Light) => println!("theme: light (not implemented yet)"),
             None => println!("theme: toggle (not implemented yet)"),
         },
-        Some(Command::Setup) => println!("setup: (not implemented yet)"),
-        Some(Command::Clean { dry_run }) => {
+        Command::Setup => println!("setup: (not implemented yet)"),
+        Command::Clean { dry_run } => {
             println!("clean: dry_run={dry_run} (not implemented yet)")
         }
-        Some(Command::Debloat { preset, dry_run }) => {
+        Command::Debloat { preset, dry_run } => {
             println!("debloat: preset={preset:?} dry_run={dry_run} (not implemented yet)")
         }
-        Some(Command::Info) => println!("info: (not implemented yet)"),
-        Some(Command::Drivers) => println!("drivers: (not implemented yet)"),
+        Command::Info => println!("info: (not implemented yet)"),
+        Command::Drivers => println!("drivers: (not implemented yet)"),
     }
 }

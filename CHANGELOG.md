@@ -8,6 +8,8 @@ All notable changes to this project are documented here, following
 
 ### Added
 
+- GTK4 + libadwaita application shell: sidebar navigation with the six tool
+  pages (Theme, Setup, Cleaner, Debloat, System Info, Drivers)
 - UX design draft (FigCraft): 6 pages - Theme, Setup, Cleaner, Debloat,
   System Info, Drivers - in dark and light variants (`design/`)
 - Rust project scaffold with clap CLI skeleton (`theme`, `setup`, `clean`,
