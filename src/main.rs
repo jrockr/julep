@@ -44,6 +44,12 @@ enum Command {
         #[arg(long)]
         check: bool,
     },
+    /// Internal: run a command as root (used by pkexec)
+    #[command(name = "__run", hide = true)]
+    Run {
+        #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
+        argv: Vec<String>,
+    },
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -191,6 +197,22 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
                 backend::drivers::fwupd_check(&mut |line| println!("{line}"));
             }
             gtk::glib::ExitCode::SUCCESS
+        }
+        Command::Run { argv } => {
+            let root = std::fs::metadata("/proc/self")
+                .map(|meta| std::os::unix::fs::MetadataExt::uid(&meta) == 0)
+                .unwrap_or(false);
+            if !root {
+                eprintln!("__run is an internal helper and only runs as root");
+                return gtk::glib::ExitCode::FAILURE;
+            }
+            let Some((program, args)) = argv.split_first() else {
+                return gtk::glib::ExitCode::FAILURE;
+            };
+            match std::process::Command::new(program).args(args).status() {
+                Ok(status) if status.success() => gtk::glib::ExitCode::SUCCESS,
+                _ => gtk::glib::ExitCode::FAILURE,
+            }
         }
     }
 }
