@@ -39,7 +39,11 @@ enum Command {
     /// Show system information
     Info,
     /// Show driver and update status
-    Drivers,
+    Drivers {
+        /// Also check for firmware updates (asks for your password)
+        #[arg(long)]
+        check: bool,
+    },
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -173,8 +177,19 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
             }
             gtk::glib::ExitCode::SUCCESS
         }
-        Command::Drivers => {
-            println!("drivers: (not implemented yet)");
+        Command::Drivers { check } => {
+            for row in backend::drivers::collect() {
+                let mark = match row.state {
+                    backend::drivers::State::Ok => "ok",
+                    backend::drivers::State::Info => "info",
+                    backend::drivers::State::Warn => "warn",
+                    backend::drivers::State::Missing => "missing",
+                };
+                println!("[{mark:<7}] {:<22} {}", row.name, row.detail);
+            }
+            if check {
+                backend::drivers::fwupd_check(&mut |line| println!("{line}"));
+            }
             gtk::glib::ExitCode::SUCCESS
         }
     }
