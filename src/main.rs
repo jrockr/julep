@@ -112,7 +112,59 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Debloat { preset, dry_run } => {
-            println!("debloat: preset={preset:?} dry_run={dry_run} (not implemented yet)");
+            let scans = backend::debloat::scan_all();
+            match preset {
+                None => {
+                    for scan in &scans {
+                        println!(
+                            "{:<10} {:>3} package(s)  {:>10}  {}",
+                            scan.id.label(),
+                            scan.packages.len(),
+                            backend::cleaner::human_size(scan.total_size()),
+                            scan.description
+                        );
+                    }
+                }
+                Some(label) => {
+                    let Some(id) = backend::debloat::PresetId::from_label(&label) else {
+                        eprintln!("unknown preset '{label}' - use office, media or bare");
+                        return gtk::glib::ExitCode::FAILURE;
+                    };
+                    let Some(scan) = scans.iter().find(|scan| scan.id == id) else {
+                        return gtk::glib::ExitCode::FAILURE;
+                    };
+                    println!(
+                        "{} - {} package(s), {}",
+                        scan.name,
+                        scan.packages.len(),
+                        backend::cleaner::human_size(scan.total_size())
+                    );
+                    for (package, size) in &scan.packages {
+                        println!("  {:<34} {:>10}", package, backend::cleaner::human_size(*size));
+                    }
+                    if !scan.conflicts.is_empty() {
+                        eprintln!(
+                            "refusing: would remove protected packages: {}",
+                            scan.conflicts.join(", ")
+                        );
+                        return gtk::glib::ExitCode::FAILURE;
+                    }
+                    if dry_run {
+                        return gtk::glib::ExitCode::SUCCESS;
+                    }
+                    print!("Remove these packages? [y/N] ");
+                    let _ = std::io::Write::flush(&mut std::io::stdout());
+                    let mut answer = String::new();
+                    let _ = std::io::stdin().read_line(&mut answer);
+                    if matches!(answer.trim(), "y" | "Y" | "yes") {
+                        let packages: Vec<String> =
+                            scan.packages.iter().map(|(p, _)| p.clone()).collect();
+                        backend::debloat::remove(&packages, &mut |line| println!("{line}"));
+                    } else {
+                        println!("cancelled");
+                    }
+                }
+            }
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Info => {

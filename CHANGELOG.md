@@ -6,6 +6,10 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Added
+
+- Debloat page and `julep debloat` CLI: office/media/bare presets expanded against installed packages, per-package sizes, apt simulation to detect protected-package conflicts, confirmation dialog, pkexec purge
+
 ## [0.1.0-alpha.2] - 2026-12-21
 
 ### Added
