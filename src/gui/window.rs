@@ -1,6 +1,9 @@
 use adw::prelude::*;
-use adw::{ApplicationWindow, HeaderBar, ToolbarView};
-use gtk::{Box, Image, Label, ListBox, ListBoxRow, Orientation, SelectionMode, Separator, Stack};
+use adw::{AboutDialog, ApplicationWindow, HeaderBar, ToolbarView};
+use gtk::{
+    gio, Box, Image, Label, ListBox, ListBoxRow, MenuButton, Orientation, SelectionMode, Separator,
+    Stack,
+};
 
 use crate::pages;
 
@@ -13,6 +16,30 @@ pub fn new_window(app: &adw::Application) -> ApplicationWindow {
         .build();
 
     let header = HeaderBar::new();
+
+    let about = gio::SimpleAction::new("about", None);
+    about.connect_activate({
+        let window = window.clone();
+        move |_, _| {
+            let dialog = AboutDialog::builder()
+                .application_name("Julep")
+                .application_icon("julep")
+                .version(env!("CARGO_PKG_VERSION"))
+                .comments("Mac-inspired desktop toolbox for Linux Mint")
+                .developer_name("Joydeep Majumdar")
+                .build();
+            dialog.present(Some(&window));
+        }
+    });
+    window.add_action(&about);
+
+    let menu = gio::Menu::new();
+    menu.append(Some("About Julep"), Some("win.about"));
+    let menu_button = MenuButton::builder()
+        .icon_name("open-menu-symbolic")
+        .menu_model(&menu)
+        .build();
+    header.pack_end(&menu_button);
 
     let stack = Stack::builder()
         .transition_type(gtk::StackTransitionType::Crossfade)
