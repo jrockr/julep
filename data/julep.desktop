@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Julep
+GenericName=Desktop Toolbox
+Comment=Mac-inspired desktop toolbox for Linux Mint
+Exec=julep
+Icon=julep
+Terminal=false
+Categories=System;Utility;Settings;
+Keywords=mac;theme;clean;debloat;drivers;info;
+StartupNotify=true

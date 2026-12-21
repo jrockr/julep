@@ -6,6 +6,12 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Added
+
+- Packaging: `.deb` build script (`packaging/build-deb.sh`), desktop entry, hicolor app icon and polkit policy
+- Hidden `julep __run` helper so pkexec prompts show the Julep polkit action instead of a generic exec
+- Custom Julep app icon (mint leaf on a glass tile, all hicolor sizes)
+
 ## [0.1.0] - 2026-12-21
 
 First v1 release - all six tool pages and their CLI commands (full list in 0.1.0-alpha.1 … 0.1.0-alpha.5).

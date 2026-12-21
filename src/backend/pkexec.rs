@@ -1,13 +1,15 @@
 use std::process::Command;
 
 /// Run a command through pkexec (polkit prompts) and capture its output.
+///
+/// The command is executed by the Julep binary itself (`julep __run ...`),
+/// so the polkit prompt shows Julep's own action instead of a generic exec.
 pub fn run(argv: &[&str]) -> Result<String, String> {
-    let Some((program, args)) = argv.split_first() else {
-        return Err("empty command".into());
-    };
+    let exe = std::env::current_exe().map_err(|err| format!("current exe: {err}"))?;
     let output = Command::new("pkexec")
-        .arg(program)
-        .args(args)
+        .arg(&exe)
+        .arg("__run")
+        .args(argv)
         .output()
         .map_err(|err| format!("could not start pkexec: {err}"))?;
     let mut text = String::from_utf8_lossy(&output.stdout).into_owned();
