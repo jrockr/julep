@@ -1,0 +1,55 @@
+/* ==== julep tweaks ==== */
+/* Re-applied by Julep's Setup page. Keep this marker comment. */
+.appmenu-sidebar.appmenu-sidebar {
+  background-color: rgba(255, 255, 255, 0.75);
+  border-color: rgba(0, 0, 0, 0.10);
+}
+.appmenu-sidebar .appmenu-sidebar-button {
+  color: #242424;
+}
+.appmenu-sidebar .appmenu-sidebar-button:hover {
+  background-color: rgba(0, 0, 0, 0.07);
+}
+.appmenu-sidebar .appmenu-system-button {
+  background-color: rgba(0, 0, 0, 0.06);
+  border-color: rgba(0, 0, 0, 0.10);
+}
+.appmenu-sidebar .appmenu-system-button-shutdown {
+  background-color: #e5484d;
+}
+.appmenu-sidebar.appmenu-sidebar.appmenu-sidebar .user-widget-label {
+  color: #242424;
+}
+#menu-search-entry {
+  border-radius: 10px;
+}
+.grouped-window-list-item-box.grouped-window-list-item-box .progress {
+  background-gradient-direction: none;
+  background-color: rgba(0, 0, 0, 0.75);
+}
+#panel.panel-top {
+  background-color: rgba(255, 255, 255, 0.55);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  color: #1d1d1f;
+}
+.dialog.prompt-dialog {
+  background-color: rgba(250, 250, 252, 0.97);
+  color: #1d1d1f;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+.dialog.prompt-dialog .prompt-dialog-info-label,
+.dialog.prompt-dialog .prompt-dialog-null-label {
+  color: #3a3a3c;
+}
+.dialog.prompt-dialog .prompt-dialog-password-entry {
+  color: #1d1d1f;
+  background-color: rgba(0, 0, 0, 0.05);
+}
+.dialog.prompt-dialog .modal-dialog-button {
+  color: #1d1d1f;
+  background-color: rgba(0, 0, 0, 0.06);
+}
+.dialog.prompt-dialog .modal-dialog-button:focus {
+  color: #ffffff;
+  background-color: #0a84ff;
+}

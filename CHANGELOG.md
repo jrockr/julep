@@ -8,6 +8,9 @@ All notable changes to this project are documented here, following
 
 ### Added
 
+- Setup page and `julep setup` CLI: component status checks and one-click
+  re-apply of theme, window buttons, panel, CSS glass/contrast tweaks, menu
+  Apple icon and Ulauncher autostart (fix assets embedded from `assets/`)
 - Theme page and `julep theme` CLI: dark/light swap of theme, icons, dock
   and wallpaper via dconf, with a Plank restart (shared backend in
   `src/backend/dconf.rs`)
