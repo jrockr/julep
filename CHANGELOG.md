@@ -6,6 +6,12 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-21
+
+### Changed
+
+- License set to MIT (LICENSE file, Cargo.toml, README, About dialog)
+
 ## [1.0.1] - 2026-12-21
 
 ### Added
