@@ -6,6 +6,10 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Added
+
+- System Info page and `julep info` CLI: OS, kernel, CPU, GPU, memory, disk, battery and uptime
+
 ## [0.1.0-alpha.3] - 2026-12-21
 
 ### Added
