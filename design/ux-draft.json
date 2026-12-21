@@ -1,0 +1,9628 @@
+[
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 40,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "Theme - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 54,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Switch the whole desktop between dark and light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 200,
+     "height": 130,
+     "props": {
+      "fills": "#141416",
+      "cornerRadius": 10,
+      "strokes": "#0a84ff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     },
+     "name": "Dark preview"
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 200,
+     "height": 24,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 254,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 266,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 278,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 136,
+     "width": 52,
+     "height": 106,
+     "props": {
+      "fills": "#1c1c1e"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 144,
+     "width": 120,
+     "height": 10,
+     "props": {
+      "fills": "#5a5a60",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 162,
+     "width": 90,
+     "height": 8,
+     "props": {
+      "fills": "#44444a",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 180,
+     "width": 104,
+     "height": 8,
+     "props": {
+      "fills": "#44444a",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 202,
+     "width": 70,
+     "height": 24,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 252,
+     "text": "Dark",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 112,
+     "width": 200,
+     "height": 130,
+     "props": {
+      "fills": "#f4f4f6",
+      "cornerRadius": 10,
+      "strokes": "#3a3a40",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     },
+     "name": "Light preview"
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 112,
+     "width": 200,
+     "height": 24,
+     "props": {
+      "fills": "#e8e8ea",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 478,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 490,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 502,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 136,
+     "width": 52,
+     "height": 106,
+     "props": {
+      "fills": "#dcdce0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 144,
+     "width": 120,
+     "height": 10,
+     "props": {
+      "fills": "#8a8a90",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 162,
+     "width": 90,
+     "height": 8,
+     "props": {
+      "fills": "#6a6a70",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 180,
+     "width": 104,
+     "height": 8,
+     "props": {
+      "fills": "#6a6a70",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 202,
+     "width": 70,
+     "height": 24,
+     "props": {
+      "fills": "#c8c8cc",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "text",
+     "x": 468,
+     "y": 252,
+     "text": "Light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 200
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 302,
+     "text": "Sync icons",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 300,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 866,
+     "y": 302,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 338,
+     "text": "Sync dock",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 336,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 866,
+     "y": 338,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 374,
+     "text": "Sync wallpaper",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 372,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#48484d",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 850,
+     "y": 374,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "Current: MacTahoe-Dark",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 568,
+     "width": 108,
+     "height": 32,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 800,
+     "y": 577.0,
+     "text": "Apply",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 108
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 1060,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "Setup - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 94,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Re-apply the full MacTahoe look and toolset",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 128,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 122,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 124,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 118,
+     "text": "Desktop theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 135,
+     "text": "MacTahoe \u00b7 GTK, Cinnamon, window borders",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 158,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 174,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 168,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 170,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 164,
+     "text": "Icons & cursors",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 181,
+     "text": "MacTahoe icons \u00b7 WhiteSur cursors",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 204,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 220,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 214,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 216,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 210,
+     "text": "Panel glass",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 227,
+     "text": "top \u00b7 28px \u00b7 translucent CSS",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 250,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 266,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 260,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 262,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 256,
+     "text": "Mint menu",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 273,
+     "text": "Apple logo \u00b7 light/dark contrast fixes",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 296,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 312,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 306,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 308,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 302,
+     "text": "Plank dock",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 319,
+     "text": "MacTahoe theme \u00b7 white glass on light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 342,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 358,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 352,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#12331b",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 354,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 348,
+     "text": "Ulauncher",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 365,
+     "text": "Spotlight launcher \u00b7 Ctrl+Space \u00b7 autostart",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 388,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 846,
+     "y": 398,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 864,
+     "y": 400,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 394,
+     "text": "Dark / Light mode",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 411,
+     "text": "mac-swap toggle \u00b7 current: dark",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 448,
+     "width": 680,
+     "height": 92,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 458,
+     "text": "10:14:07  theme MacTahoe-Dark applied",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 478,
+     "text": "10:14:07  dock restarted \u00b7 plank",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 498,
+     "text": "10:14:08  panel glass + menu contrast OK",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 518,
+     "text": "10:14:08  ulauncher running \u00b7 Ctrl+Space",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "Everything is up to date",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 690,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 690,
+     "y": 577.0,
+     "text": "Check",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    },
+    {
+     "type": "rectangle",
+     "x": 804,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 804,
+     "y": 577.0,
+     "text": "Refresh",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 2080,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "Cleaner - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 134,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 824,
+     "y": 56,
+     "width": 100,
+     "height": 30,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 824,
+     "y": 64.0,
+     "text": "Scan",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Last scan: 2 min ago  \u00b7  6.8 GB reclaimable",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 126,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 124,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 119,
+     "text": "APT cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 136,
+     "text": "downloaded .deb files",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 125,
+     "text": "1.2 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 164,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 178,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 176,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 171,
+     "text": "Unused packages",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 188,
+     "text": "autoremove candidates \u00b7 14 packages",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 177,
+     "text": "1.8 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 216,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 230,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 223,
+     "text": "Journal logs",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 240,
+     "text": "systemd journal older than 2 weeks",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 229,
+     "text": "480 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 268,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 282,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 280,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 275,
+     "text": "User cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 292,
+     "text": "~/.cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 281,
+     "text": "640 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 320,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 334,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 327,
+     "text": "Thumbnails",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 344,
+     "text": "~/.cache/thumbnails",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 333,
+     "text": "95 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 372,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 386,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 379,
+     "text": "Unused Flatpaks",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 396,
+     "text": "runtimes nobody uses",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 385,
+     "text": "2.1 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 424,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 438,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 431,
+     "text": "Homebrew cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 448,
+     "text": "brew cleanup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 437,
+     "text": "520 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "3 selected  \u00b7  2.4 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 804,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#ff453a",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 804,
+     "y": 577.0,
+     "text": "Clean",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 3100,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "Debloat - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 174,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 92,
+     "width": 680,
+     "height": 34,
+     "props": {
+      "fills": "#3a3016",
+      "cornerRadius": 8,
+      "strokes": "#5c4a1c",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 101,
+     "text": "Core desktop packages are protected and never removed.",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10.5,
+      "fontWeight": 400,
+      "fills": "#e8c05d"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 140,
+     "width": 680,
+     "height": 190,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 152,
+     "text": "\u25be",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 150,
+     "text": "Office & docs",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 152,
+     "text": "6 packages  \u00b7  1.1 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 340
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 174,
+     "width": 648,
+     "height": 1,
+     "props": {
+      "fills": "#3a3a40"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 186,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 184,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 185,
+     "text": "libreoffice-writer",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 185,
+     "text": "320 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 208,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 206,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 207,
+     "text": "libreoffice-calc",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 207,
+     "text": "180 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 230,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 228,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 229,
+     "text": "libreoffice-impress",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 229,
+     "text": "140 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 252,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 251,
+     "text": "libreoffice-draw",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 251,
+     "text": "90 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 274,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 272,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 273,
+     "text": "thunderbird",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 273,
+     "text": "260 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 296,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 295,
+     "text": "simple-scan",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 295,
+     "text": "40 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 344,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 358,
+     "text": "\u25b8",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 356,
+     "text": "Media & chat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 359,
+     "text": "8 packages  \u00b7  240 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 340
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 396,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 410,
+     "text": "\u25b8",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 408,
+     "text": "Bare minimum",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 411,
+     "text": "aggressive  \u00b7  removes everything optional",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 250
+    },
+    {
+     "type": "rectangle",
+     "x": 846,
+     "y": 408,
+     "width": 66,
+     "height": 20,
+     "props": {
+      "fills": "#5c1a20",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 846,
+     "y": 411,
+     "text": "CAUTION",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#ff8a80",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 66
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "4 packages selected  \u00b7  0.9 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 760,
+     "y": 568,
+     "width": 150,
+     "height": 32,
+     "props": {
+      "fills": "#ff453a",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 577.0,
+     "text": "Remove selected",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 150
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 4120,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "System Info - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 214,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 100,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 112,
+     "text": "OS",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 132,
+     "text": "Linux Mint 27 \"Adrien\"",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 158,
+     "text": "x86_64  \u00b7  Cinnamon",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 100,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 112,
+     "text": "Kernel",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 132,
+     "text": "7.0.0-48-generic",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 158,
+     "text": "booted 2h 14m ago",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 208,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 220,
+     "text": "CPU",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 240,
+     "text": "AMD Ryzen 7 5800H",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 266,
+     "text": "16 threads  \u00b7  up to 4.4 GHz",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 208,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 220,
+     "text": "GPU",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 240,
+     "text": "RTX 3050 Ti + Radeon Vega",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 266,
+     "text": "hybrid graphics",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 316,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 328,
+     "text": "Memory",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 348,
+     "text": "15 GB  \u00b7  24% used",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 374,
+     "text": "3.7 GB of 15.0 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 392,
+     "width": 302,
+     "height": 5,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 392,
+     "width": 73,
+     "height": 5,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 316,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 328,
+     "text": "Disk",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 348,
+     "text": "1 TB NVMe",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 374,
+     "text": "88 GB free",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 5140,
+   "y": 0,
+   "width": 960,
+   "height": 640,
+   "name": "Drivers - Dark",
+   "props": {
+    "fills": "#1d1d1f",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#3a3a40",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#2a2a2e"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#9a9aa0",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#232326"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 254,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#3a3a40",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#1f1f22"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 96,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 117,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 106,
+     "text": "NVIDIA GeForce RTX 3050 Ti",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 126,
+     "text": "driver 595.xx  \u00b7  loaded",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 114,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 156,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 177,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 166,
+     "text": "AMD P-State",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 186,
+     "text": "amd_pstate: active",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 174,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 216,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 237,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 226,
+     "text": "ASUS WMI",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 246,
+     "text": "asus-wmi  \u00b7  hotkeys available",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 234,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 276,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 297,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#0a84ff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 286,
+     "text": "Firmware updates",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 306,
+     "text": "fwupd  \u00b7  supported devices found",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 824,
+     "y": 286,
+     "width": 84,
+     "height": 30,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 824,
+     "y": 294.0,
+     "text": "Check",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 84
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 336,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 357,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 346,
+     "text": "Keyboard backlight",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 366,
+     "text": "asus::kbd_backlight  \u00b7  level 3",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 354,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 396,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#2b2b30",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 417,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 406,
+     "text": "AULA F108Pro",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#f5f5f7"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 426,
+     "text": "connected  \u00b7  SONiX 0c45:800a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#9a9aa0"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 414,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#9a9aa0"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 40,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "Theme - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 54,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Switch the whole desktop between dark and light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 200,
+     "height": 130,
+     "props": {
+      "fills": "#141416",
+      "cornerRadius": 10,
+      "strokes": "#d5d5da",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     },
+     "name": "Dark preview"
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 200,
+     "height": 24,
+     "props": {
+      "fills": "#26262a",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 254,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 266,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 278,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 136,
+     "width": 52,
+     "height": 106,
+     "props": {
+      "fills": "#1c1c1e"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 144,
+     "width": 120,
+     "height": 10,
+     "props": {
+      "fills": "#5a5a60",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 162,
+     "width": 90,
+     "height": 8,
+     "props": {
+      "fills": "#44444a",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 180,
+     "width": 104,
+     "height": 8,
+     "props": {
+      "fills": "#44444a",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 306,
+     "y": 202,
+     "width": 70,
+     "height": 24,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 252,
+     "text": "Dark",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 112,
+     "width": 200,
+     "height": 130,
+     "props": {
+      "fills": "#f4f4f6",
+      "cornerRadius": 10,
+      "strokes": "#0a84ff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     },
+     "name": "Light preview"
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 112,
+     "width": 200,
+     "height": 24,
+     "props": {
+      "fills": "#e8e8ea",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 478,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 490,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 502,
+     "y": 120,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 468,
+     "y": 136,
+     "width": 52,
+     "height": 106,
+     "props": {
+      "fills": "#dcdce0"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 144,
+     "width": 120,
+     "height": 10,
+     "props": {
+      "fills": "#8a8a90",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 162,
+     "width": 90,
+     "height": 8,
+     "props": {
+      "fills": "#6a6a70",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 180,
+     "width": 104,
+     "height": 8,
+     "props": {
+      "fills": "#6a6a70",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 530,
+     "y": 202,
+     "width": 70,
+     "height": 24,
+     "props": {
+      "fills": "#c8c8cc",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "text",
+     "x": 468,
+     "y": 252,
+     "text": "Light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 200
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 302,
+     "text": "Sync icons",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 300,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 866,
+     "y": 302,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 338,
+     "text": "Sync dock",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 336,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 866,
+     "y": 338,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 374,
+     "text": "Sync wallpaper",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 848,
+     "y": 372,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#c9c9ce",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 850,
+     "y": 374,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#f0f0f3",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "Current: MacTahoe-Light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 800,
+     "y": 568,
+     "width": 108,
+     "height": 32,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 800,
+     "y": 577.0,
+     "text": "Apply",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 108
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 1060,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "Setup - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 94,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Re-apply the full MacTahoe look and toolset",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 128,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 122,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 124,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 118,
+     "text": "Desktop theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 135,
+     "text": "MacTahoe \u00b7 GTK, Cinnamon, window borders",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 158,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 174,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 168,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 170,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 164,
+     "text": "Icons & cursors",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 181,
+     "text": "MacTahoe icons \u00b7 WhiteSur cursors",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 204,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 220,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 214,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 216,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 210,
+     "text": "Panel glass",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 227,
+     "text": "top \u00b7 28px \u00b7 translucent CSS",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 250,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 266,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 260,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 262,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 256,
+     "text": "Mint menu",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 273,
+     "text": "Apple logo \u00b7 light/dark contrast fixes",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 296,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 312,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 306,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 308,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 302,
+     "text": "Plank dock",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 319,
+     "text": "MacTahoe theme \u00b7 white glass on light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 342,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 262,
+     "y": 358,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 806,
+     "y": 352,
+     "width": 100,
+     "height": 20,
+     "props": {
+      "fills": "#d7f5dd",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 806,
+     "y": 354,
+     "text": "applied",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#30d158",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 348,
+     "text": "Ulauncher",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 365,
+     "text": "Spotlight launcher \u00b7 Ctrl+Space \u00b7 autostart",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 388,
+     "width": 680,
+     "height": 40,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 846,
+     "y": 398,
+     "width": 36,
+     "height": 20,
+     "props": {
+      "fills": "#c9c9ce",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 848,
+     "y": 400,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 394,
+     "text": "Dark / Light mode",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 411,
+     "text": "mac-swap toggle \u00b7 current: light",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 448,
+     "width": 680,
+     "height": 92,
+     "props": {
+      "fills": "#f0f0f3",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 458,
+     "text": "10:14:07  theme MacTahoe-Light applied",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 478,
+     "text": "10:14:07  dock restarted \u00b7 plank",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 498,
+     "text": "10:14:08  panel glass + menu contrast OK",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 518,
+     "text": "10:14:08  ulauncher running \u00b7 Ctrl+Space",
+     "props": {
+      "fontFamily": "DejaVu Sans Mono",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#f0f0f3",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "Everything is up to date",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 690,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 690,
+     "y": 577.0,
+     "text": "Check",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    },
+    {
+     "type": "rectangle",
+     "x": 804,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 804,
+     "y": 577.0,
+     "text": "Refresh",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 2080,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "Cleaner - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 134,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 824,
+     "y": 56,
+     "width": 100,
+     "height": 30,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 824,
+     "y": 64.0,
+     "text": "Scan",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 100
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 88,
+     "text": "Last scan: 2 min ago  \u00b7  6.8 GB reclaimable",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 112,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 126,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 124,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 119,
+     "text": "APT cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 136,
+     "text": "downloaded .deb files",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 125,
+     "text": "1.2 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 164,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 178,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 176,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 171,
+     "text": "Unused packages",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 188,
+     "text": "autoremove candidates \u00b7 14 packages",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 177,
+     "text": "1.8 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 216,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 230,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 223,
+     "text": "Journal logs",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 240,
+     "text": "systemd journal older than 2 weeks",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 229,
+     "text": "480 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 268,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 282,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 263,
+     "y": 280,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 275,
+     "text": "User cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 292,
+     "text": "~/.cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 281,
+     "text": "640 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 320,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 334,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 327,
+     "text": "Thumbnails",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 344,
+     "text": "~/.cache/thumbnails",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 333,
+     "text": "95 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 372,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 386,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 379,
+     "text": "Unused Flatpaks",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 396,
+     "text": "runtimes nobody uses",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 385,
+     "text": "2.1 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 424,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 438,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 431,
+     "text": "Homebrew cache",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 448,
+     "text": "brew cleanup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 437,
+     "text": "520 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#f0f0f3",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "3 selected  \u00b7  2.4 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 804,
+     "y": 568,
+     "width": 104,
+     "height": 32,
+     "props": {
+      "fills": "#ff453a",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 804,
+     "y": 577.0,
+     "text": "Clean",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 104
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 3100,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "Debloat - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 174,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 92,
+     "width": 680,
+     "height": 34,
+     "props": {
+      "fills": "#fff3d1",
+      "cornerRadius": 8,
+      "strokes": "#e6cf8f",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 101,
+     "text": "Core desktop packages are protected and never removed.",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10.5,
+      "fontWeight": 400,
+      "fills": "#7a5d14"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 140,
+     "width": 680,
+     "height": 190,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 152,
+     "text": "\u25be",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 150,
+     "text": "Office & docs",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 152,
+     "text": "6 packages  \u00b7  1.1 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 340
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 174,
+     "width": 648,
+     "height": 1,
+     "props": {
+      "fills": "#d5d5da"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 186,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 184,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 185,
+     "text": "libreoffice-writer",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 185,
+     "text": "320 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 208,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 206,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 207,
+     "text": "libreoffice-calc",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 207,
+     "text": "180 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 230,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 228,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 229,
+     "text": "libreoffice-impress",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 229,
+     "text": "140 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 252,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 251,
+     "text": "libreoffice-draw",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 251,
+     "text": "90 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 274,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 4
+     }
+    },
+    {
+     "type": "text",
+     "x": 265,
+     "y": 272,
+     "text": "\u2713",
+     "props": {
+      "fontFamily": "DejaVu Sans",
+      "fontSize": 11,
+      "fontWeight": 700,
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 273,
+     "text": "thunderbird",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 273,
+     "text": "260 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 262,
+     "y": 296,
+     "width": 16,
+     "height": 16,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 4,
+      "strokes": "#6a6a70",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 288,
+     "y": 295,
+     "text": "simple-scan",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 11,
+      "fontWeight": 400,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 700,
+     "y": 295,
+     "text": "40 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 200
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 344,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 358,
+     "text": "\u25b8",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 356,
+     "text": "Media & chat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 359,
+     "text": "8 packages  \u00b7  240 MB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 340
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 396,
+     "width": 680,
+     "height": 44,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 410,
+     "text": "\u25b8",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 282,
+     "y": 408,
+     "text": "Bare minimum",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 560,
+     "y": 411,
+     "text": "aggressive  \u00b7  removes everything optional",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "right"
+     },
+     "width": 250
+    },
+    {
+     "type": "rectangle",
+     "x": 846,
+     "y": 408,
+     "width": 66,
+     "height": 20,
+     "props": {
+      "fills": "#5c1a20",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 846,
+     "y": 411,
+     "text": "CAUTION",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 9,
+      "fontWeight": 700,
+      "fills": "#ff8a80",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 66
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 560,
+     "width": 680,
+     "height": 48,
+     "props": {
+      "fills": "#f0f0f3",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 574,
+     "text": "4 packages selected  \u00b7  0.9 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 760,
+     "y": 568,
+     "width": 150,
+     "height": 32,
+     "props": {
+      "fills": "#ff453a",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 760,
+     "y": 577.0,
+     "text": "Remove selected",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 150
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 4120,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "System Info - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 214,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 100,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 112,
+     "text": "OS",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 132,
+     "text": "Linux Mint 27 \"Adrien\"",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 158,
+     "text": "x86_64  \u00b7  Cinnamon",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 100,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 112,
+     "text": "Kernel",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 132,
+     "text": "7.0.0-48-generic",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 158,
+     "text": "booted 2h 14m ago",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 208,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 220,
+     "text": "CPU",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 240,
+     "text": "AMD Ryzen 7 5800H",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 266,
+     "text": "16 threads  \u00b7  up to 4.4 GHz",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 208,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 220,
+     "text": "GPU",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 240,
+     "text": "RTX 3050 Ti + Radeon Vega",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 266,
+     "text": "hybrid graphics",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 316,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 328,
+     "text": "Memory",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 348,
+     "text": "15 GB  \u00b7  24% used",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 260,
+     "y": 374,
+     "text": "3.7 GB of 15.0 GB",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 392,
+     "width": 302,
+     "height": 5,
+     "props": {
+      "fills": "#d5d5da",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 260,
+     "y": 392,
+     "width": 73,
+     "height": 5,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 590,
+     "y": 316,
+     "width": 334,
+     "height": 92,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 328,
+     "text": "Disk",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 348,
+     "text": "1 TB NVMe",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 15,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 606,
+     "y": 374,
+     "text": "88 GB free",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    }
+   ]
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "type": "frame",
+   "x": 5140,
+   "y": 700,
+   "width": 960,
+   "height": 640,
+   "name": "Drivers - Light",
+   "props": {
+    "fills": "#f5f5f7",
+    "cornerRadius": 12,
+    "clip": true,
+    "strokes": "#d5d5da",
+    "strokeWeight": 1,
+    "strokeAlign": "inside"
+   },
+   "children": [
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 0,
+     "width": 960,
+     "height": 40,
+     "props": {
+      "fills": "#e8e8ec"
+     },
+     "name": "Headerbar"
+    },
+    {
+     "type": "ellipse",
+     "x": 16,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#ff5f57"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 36,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#febc2e"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 56,
+     "y": 14,
+     "width": 12,
+     "height": 12,
+     "props": {
+      "fills": "#28c840"
+     }
+    },
+    {
+     "type": "text",
+     "x": 0,
+     "y": 13,
+     "text": "Julep",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#6e6e73",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 960
+    },
+    {
+     "type": "rectangle",
+     "x": 0,
+     "y": 40,
+     "width": 220,
+     "height": 600,
+     "props": {
+      "fills": "#ececef"
+     },
+     "name": "Sidebar"
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 62,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#bf5af2",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 68,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 65,
+     "text": "Theme",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 102,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ffd60a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 108,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 26,
+     "y": 110,
+     "width": 4,
+     "height": 4,
+     "props": {
+      "fills": "#ffd60a"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 105,
+     "text": "Setup",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 142,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff9f0a",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 24,
+     "y": 148,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 2
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 145,
+     "text": "Cleaner",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 182,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#ff375f",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "star",
+     "x": 23,
+     "y": 187,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#ffffff",
+      "pointCount": 5
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 185,
+     "text": "Debloat",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 222,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 25,
+     "y": 228,
+     "width": 6,
+     "height": 6,
+     "props": {
+      "fill": "none",
+      "cornerRadius": 2,
+      "strokes": "#ffffff",
+      "strokeWeight": 1,
+      "strokeAlign": "inside"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 225,
+     "text": "System Info",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 8,
+     "y": 254,
+     "width": 204,
+     "height": 34,
+     "props": {
+      "fills": "#d8d8dd",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 18,
+     "y": 262,
+     "width": 20,
+     "height": 20,
+     "props": {
+      "fills": "#30d158",
+      "cornerRadius": 6
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 24,
+     "y": 268,
+     "width": 8,
+     "height": 8,
+     "props": {
+      "fills": "#ffffff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 48,
+     "y": 265,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 220,
+     "y": 40,
+     "width": 740,
+     "height": 600,
+     "props": {
+      "fills": "#f7f7f9"
+     }
+    },
+    {
+     "type": "text",
+     "x": 244,
+     "y": 58,
+     "text": "Drivers",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 20,
+      "fontWeight": 700,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 96,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 117,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 106,
+     "text": "NVIDIA GeForce RTX 3050 Ti",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 126,
+     "text": "driver 595.xx  \u00b7  loaded",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 114,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 156,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 177,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 166,
+     "text": "AMD P-State",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 186,
+     "text": "amd_pstate: active",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 174,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 216,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 237,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 226,
+     "text": "ASUS WMI",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 246,
+     "text": "asus-wmi  \u00b7  hotkeys available",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 234,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 276,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 297,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#0a84ff"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 286,
+     "text": "Firmware updates",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 306,
+     "text": "fwupd  \u00b7  supported devices found",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 824,
+     "y": 286,
+     "width": 84,
+     "height": 30,
+     "props": {
+      "fills": "#0a84ff",
+      "cornerRadius": 8
+     }
+    },
+    {
+     "type": "text",
+     "x": 824,
+     "y": 294.0,
+     "text": "Check",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 12,
+      "fontWeight": 600,
+      "fills": "#ffffff",
+      "textAutoResize": "height",
+      "textAlign": "center"
+     },
+     "width": 84
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 336,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 357,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 346,
+     "text": "Keyboard backlight",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 366,
+     "text": "asus::kbd_backlight  \u00b7  level 3",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 354,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "rectangle",
+     "x": 244,
+     "y": 396,
+     "width": 680,
+     "height": 52,
+     "props": {
+      "fills": "#ffffff",
+      "cornerRadius": 10
+     }
+    },
+    {
+     "type": "ellipse",
+     "x": 260,
+     "y": 417,
+     "width": 10,
+     "height": 10,
+     "props": {
+      "fills": "#30d158"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 406,
+     "text": "AULA F108Pro",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 13,
+      "fontWeight": 600,
+      "fills": "#1d1d1f"
+     }
+    },
+    {
+     "type": "text",
+     "x": 280,
+     "y": 426,
+     "text": "connected  \u00b7  SONiX 0c45:800a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 10,
+      "fontWeight": 400,
+      "fills": "#6e6e73"
+     }
+    },
+    {
+     "type": "text",
+     "x": 820,
+     "y": 414,
+     "text": "\u203a",
+     "props": {
+      "fontFamily": "Nimbus Sans",
+      "fontSize": 14,
+      "fontWeight": 600,
+      "fills": "#6e6e73"
+     }
+    }
+   ]
+  }
+ }
+]
