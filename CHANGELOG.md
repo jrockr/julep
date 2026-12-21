@@ -6,6 +6,20 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-21
+
+### Added
+
+- CI workflow: format check, clippy (deny warnings), tests and `.deb` build
+
+### Changed
+
+- The user-cache cleaner skips cache directories of running applications
+
+### Fixed
+
+- Clippy: collapsible `if` in the directory size walker
+
 ## [1.0.0] - 2026-12-21
 
 First stable release - all v1 acceptance criteria met (see 0.1.0 … 0.5.0 for the full history).
