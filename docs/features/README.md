@@ -13,4 +13,5 @@ the important details.
 | Drivers status | [drivers.md](drivers.md) |
 | Desktop notifications | [notifications.md](notifications.md) |
 | Confirmation before every action | [confirmations.md](confirmations.md) |
+| Compatibility checks (greyed-out features) | [compatibility.md](compatibility.md) |
 | Packaging (.deb, polkit, icon) | [packaging.md](packaging.md) |

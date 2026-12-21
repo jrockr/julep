@@ -35,6 +35,10 @@ pub fn build() -> PreferencesPage {
             let check = CheckButton::new();
             check.set_active(true);
             check.set_valign(gtk::Align::Center);
+            if !scan.conflicts.is_empty() {
+                check.set_sensitive(false);
+                check.set_active(false);
+            }
             row.add_prefix(&check);
             let size_label = Label::new(Some(&human_size(*size)));
             size_label.add_css_class("dim-label");

@@ -6,6 +6,7 @@ use adw::{ActionRow, PreferencesGroup, PreferencesPage};
 use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::drivers::{self, State};
+use crate::backend::compat;
 
 fn state_class(state: State) -> &'static str {
     match state {
@@ -45,6 +46,10 @@ pub fn build() -> PreferencesPage {
 
     let check = Button::with_label("Check firmware updates");
     check.add_css_class("pill");
+    if !compat::fwupd_available() {
+        check.set_sensitive(false);
+        check.set_tooltip_text(Some("fwupdmgr is not installed"));
+    }
     let actions = Box::new(Orientation::Horizontal, 8);
     actions.set_halign(gtk::Align::End);
     actions.append(&check);
