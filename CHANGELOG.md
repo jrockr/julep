@@ -6,6 +6,13 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.5.0] - 2026-12-21
+
+### Added
+
+- About dialog (name, version, icon, description) from the headerbar menu
+- Select all / Select none buttons on the Debloat page
+
 ## [0.4.0] - 2026-12-21
 
 ### Added
