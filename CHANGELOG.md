@@ -8,6 +8,9 @@ All notable changes to this project are documented here, following
 
 ### Added
 
+- Theme page and `julep theme` CLI: dark/light swap of theme, icons, dock
+  and wallpaper via dconf, with a Plank restart (shared backend in
+  `src/backend/dconf.rs`)
 - GTK4 + libadwaita application shell: sidebar navigation with the six tool
   pages (Theme, Setup, Cleaner, Debloat, System Info, Drivers)
 - UX design draft (FigCraft): 6 pages - Theme, Setup, Cleaner, Debloat,
