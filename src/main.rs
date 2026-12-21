@@ -82,7 +82,33 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Clean { dry_run } => {
-            println!("clean: dry_run={dry_run} (not implemented yet)");
+            let targets = backend::cleaner::scan();
+            for target in &targets {
+                let count = if target.items > 0 {
+                    format!("{:>4} items  ", target.items)
+                } else {
+                    String::new()
+                };
+                println!(
+                    "{:>10}  {count}{}{}",
+                    backend::cleaner::human_size(target.size_bytes),
+                    target.name,
+                    if target.root { "  (root)" } else { "" }
+                );
+            }
+            if dry_run {
+                return gtk::glib::ExitCode::SUCCESS;
+            }
+            print!("Clean all targets? [y/N] ");
+            let _ = std::io::Write::flush(&mut std::io::stdout());
+            let mut answer = String::new();
+            let _ = std::io::stdin().read_line(&mut answer);
+            if matches!(answer.trim(), "y" | "Y" | "yes") {
+                let ids: Vec<backend::cleaner::TargetId> = targets.iter().map(|t| t.id).collect();
+                backend::cleaner::clean(&ids, &mut |line| println!("{line}"));
+            } else {
+                println!("cancelled");
+            }
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Debloat { preset, dry_run } => {

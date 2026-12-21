@@ -3,6 +3,7 @@ use std::rc::Rc;
 
 use adw::prelude::*;
 use adw::{ActionRow, PreferencesGroup, PreferencesPage};
+use gtk::glib;
 use gtk::{Box, Button, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::setup::{self, Status};
@@ -52,8 +53,8 @@ pub fn build() -> PreferencesPage {
             }
             for component in setup::check_all() {
                 let row = ActionRow::builder()
-                    .title(component.name)
-                    .subtitle(component.description)
+                    .title(glib::markup_escape_text(component.name))
+                    .subtitle(glib::markup_escape_text(&component.description))
                     .build();
                 let (text, class) = match component.status {
                     Status::Applied => ("applied", "success"),
