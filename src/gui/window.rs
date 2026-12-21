@@ -97,8 +97,13 @@ pub fn new_window(app: &adw::Application) -> ApplicationWindow {
             }
         }
     });
-    if let Some(first) = sidebar.row_at_index(0) {
-        sidebar.select_row(Some(&first));
+    // Start page: first by default; JULEP_PAGE selects one (used for screenshots).
+    let start = std::env::var("JULEP_PAGE")
+        .ok()
+        .and_then(|value| value.parse::<i32>().ok())
+        .unwrap_or(0);
+    if let Some(row) = sidebar.row_at_index(start) {
+        sidebar.select_row(Some(&row));
     }
 
     let content = Box::new(Orientation::Horizontal, 0);

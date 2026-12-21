@@ -6,6 +6,14 @@ macOS-like look and keeps the machine healthy.
 > Named after the mint julep. The UX draft lives in [`design/`](design/) -
 > 6 tool pages in dark and light (`design/screens/`).
 
+## Screenshots
+
+| | |
+|---|---|
+| ![Theme](docs/screenshots/0.png) | ![Setup](docs/screenshots/1.png) |
+| ![Cleaner](docs/screenshots/2.png) | ![Debloat](docs/screenshots/3.png) |
+| ![System Info](docs/screenshots/4.png) | ![Drivers](docs/screenshots/5.png) |
+
 ## Features
 
 - **Theme** - one-click dark/light swap of the MacTahoe theme, icons, dock and
