@@ -6,6 +6,8 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.1.0-alpha.1] - 2026-12-21
+
 ### Added
 
 - Theme page and `julep theme` CLI: dark/light swap of theme, icons, dock
