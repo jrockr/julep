@@ -1,12 +1,11 @@
-use std::cell::RefCell;
 use std::rc::Rc;
 
 use adw::prelude::*;
 use adw::{ActionRow, PreferencesGroup, PreferencesPage};
-use gtk::glib;
-use gtk::{Box, Button, Label, Orientation, ScrolledWindow, TextView};
+use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::setup::{self, Status};
+use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
     let page = PreferencesPage::new();
@@ -16,6 +15,22 @@ pub fn build() -> PreferencesPage {
         .description("The MacTahoe look on this machine")
         .build();
     page.add(&components);
+
+    let rows: Rc<Vec<(ActionRow, Label)>> = Rc::new(
+        setup::check_all()
+            .into_iter()
+            .map(|component| {
+                let row = ActionRow::builder()
+                    .title(glib::markup_escape_text(component.name))
+                    .subtitle(glib::markup_escape_text(&component.description))
+                    .build();
+                let badge = Label::new(None);
+                row.add_suffix(&badge);
+                components.add(&row);
+                (row, badge)
+            })
+            .collect(),
+    );
 
     let log_view = TextView::builder().editable(false).monospace(true).build();
     let log_scroll = ScrolledWindow::builder()
@@ -43,30 +58,29 @@ pub fn build() -> PreferencesPage {
     action_group.add(&actions);
     page.add(&action_group);
 
-    let rows: Rc<RefCell<Vec<ActionRow>>> = Rc::new(RefCell::new(Vec::new()));
     let populate: Rc<dyn Fn()> = Rc::new({
-        let components = components.clone();
         let rows = rows.clone();
+        let status = status.clone();
         move || {
-            for row in rows.borrow_mut().drain(..) {
-                components.remove(&row);
-            }
-            for component in setup::check_all() {
-                let row = ActionRow::builder()
-                    .title(glib::markup_escape_text(component.name))
-                    .subtitle(glib::markup_escape_text(&component.description))
-                    .build();
+            let components = setup::check_all();
+            let mut applied = 0;
+            for ((row, badge), component) in rows.iter().zip(&components) {
                 let (text, class) = match component.status {
-                    Status::Applied => ("applied", "success"),
+                    Status::Applied => {
+                        applied += 1;
+                        ("applied", "success")
+                    }
                     Status::Missing => ("missing", "warning"),
                     Status::NotInstalled => ("not installed", "error"),
                 };
-                let badge = Label::new(Some(text));
+                for existing in ["success", "warning", "error"] {
+                    badge.remove_css_class(existing);
+                }
                 badge.add_css_class(class);
-                row.add_suffix(&badge);
-                components.add(&row);
-                rows.borrow_mut().push(row);
+                badge.set_text(text);
+                row.set_subtitle(&glib::markup_escape_text(&component.description));
             }
+            status.set_text(&format!("{applied}/{} applied", components.len()));
         }
     });
     populate();
@@ -78,14 +92,20 @@ pub fn build() -> PreferencesPage {
 
     refresh.connect_clicked({
         let populate = populate.clone();
-        let buffer = log_view.buffer();
-        let status = status.clone();
+        let log_view = log_view.clone();
         move |_| {
-            for line in setup::apply_all() {
-                buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
-            }
-            status.set_text("Refreshed");
-            populate();
+            let buffer = log_view.buffer();
+            let populate = populate.clone();
+            confirm(
+                "Re-apply the MacTahoe look?",
+                "Theme, panel, menu, dock and launcher will be re-applied.",
+                move || {
+                    for line in setup::apply_all() {
+                        buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
+                    }
+                    populate();
+                },
+            );
         }
     });
 

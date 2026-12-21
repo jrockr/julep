@@ -21,7 +21,7 @@ mkdir -p "$STAGE/DEBIAN" "$STAGE/usr/bin" "$STAGE/usr/share/applications" \
          "$STAGE/usr/share/icons/hicolor"
 
 install -m 0755 target/release/julep "$STAGE/usr/bin/julep"
-install -m 0644 data/julep.desktop "$STAGE/usr/share/applications/"
+install -m 0644 data/org.julep.Toolbox.desktop "$STAGE/usr/share/applications/"
 install -m 0644 data/polkit/org.julep.Toolbox.policy "$STAGE/usr/share/polkit-1/actions/"
 
 shopt -s nullglob

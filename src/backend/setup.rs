@@ -13,6 +13,16 @@ pub enum Status {
     NotInstalled,
 }
 
+impl Status {
+    pub fn label(self) -> &'static str {
+        match self {
+            Status::Applied => "applied",
+            Status::Missing => "missing",
+            Status::NotInstalled => "not installed",
+        }
+    }
+}
+
 pub struct Component {
     pub name: &'static str,
     pub description: String,

@@ -255,8 +255,35 @@ pub fn scan() -> Vec<ScanResult> {
 }
 
 // ---------------------------------------------------------------- cleaning
-pub fn clean(ids: &[TargetId], log: &mut dyn FnMut(String)) {
+pub struct CleanSummary {
+    pub bytes: u64,
+}
+
+fn cache_cutoff() -> SystemTime {
+    SystemTime::now()
+        .checked_sub(CACHE_MAX_AGE)
+        .unwrap_or(SystemTime::UNIX_EPOCH)
+}
+
+fn target_size(id: TargetId) -> u64 {
+    match id {
+        TargetId::AptCache => dir_size(Path::new("/var/cache/apt/archives")).0,
+        TargetId::AutoRemove => package_size(&autoremove_packages()),
+        TargetId::Journal => journal_bytes(),
+        TargetId::UserCache => old_files(&glib::home_dir().join(".cache"), cache_cutoff()).0,
+        TargetId::Thumbnails => dir_size(&glib::home_dir().join(".cache/thumbnails")).0,
+        TargetId::BrewCache => dir_size(&brew_cache()).0,
+    }
+}
+
+pub fn recovered(before: u64, after: u64) -> u64 {
+    before.saturating_sub(after)
+}
+
+pub fn clean(ids: &[TargetId], log: &mut dyn FnMut(String)) -> CleanSummary {
+    let mut bytes = 0u64;
     for id in ids {
+        let before = target_size(*id);
         match id {
             TargetId::AptCache => run_root(&["apt-get", "clean"], log),
             TargetId::AutoRemove => run_root(&["apt-get", "autoremove", "--purge", "-y"], log),
@@ -288,7 +315,10 @@ pub fn clean(ids: &[TargetId], log: &mut dyn FnMut(String)) {
                 run_user(&[brew, "cleanup", "-s"], log);
             }
         }
+        bytes += recovered(before, target_size(*id));
     }
+    log(format!("recovered {}", human_size(bytes)));
+    CleanSummary { bytes }
 }
 
 fn run_root(argv: &[&str], log: &mut dyn FnMut(String)) {
@@ -383,6 +413,12 @@ fn remove_contents(path: &Path) -> (u64, usize) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn recovered_is_saturating_difference() {
+        assert_eq!(recovered(10, 4), 6);
+        assert_eq!(recovered(4, 10), 0);
+    }
 
     #[test]
     fn human_size_scales_units() {
