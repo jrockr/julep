@@ -59,14 +59,22 @@ pub struct ApplyOptions {
 
 impl Default for ApplyOptions {
     fn default() -> Self {
-        Self { icons: true, dock: true, wallpaper: true }
+        Self {
+            icons: true,
+            dock: true,
+            wallpaper: true,
+        }
     }
 }
 
 fn settings(schema: &str) -> Option<gio::Settings> {
     let source = gio::SettingsSchemaSource::default()?;
     let schema = source.lookup(schema, true)?;
-    Some(gio::Settings::new_full(&schema, None::<&gio::SettingsBackend>, None))
+    Some(gio::Settings::new_full(
+        &schema,
+        None::<&gio::SettingsBackend>,
+        None,
+    ))
 }
 
 fn plank_settings() -> Option<gio::Settings> {
@@ -118,7 +126,11 @@ pub fn current_mode() -> Mode {
     let name = settings("org.cinnamon.theme")
         .map(|s| s.string("name").to_string())
         .unwrap_or_default();
-    if name.contains("Light") { Mode::Light } else { Mode::Dark }
+    if name.contains("Light") {
+        Mode::Light
+    } else {
+        Mode::Dark
+    }
 }
 
 /// MacTahoe variants actually installed in ~/.themes (Dark first).
@@ -136,11 +148,19 @@ pub fn installed_modes() -> Vec<Mode> {
 pub fn apply(mode: Mode, opts: &ApplyOptions) -> Result<(), String> {
     set_string("org.cinnamon.theme", "name", &mode.theme())?;
     set_string("org.cinnamon.desktop.interface", "gtk-theme", &mode.theme())?;
-    set_string("org.cinnamon.desktop.wm.preferences", "theme", &mode.theme())?;
+    set_string(
+        "org.cinnamon.desktop.wm.preferences",
+        "theme",
+        &mode.theme(),
+    )?;
     set_string("org.gnome.desktop.interface", "gtk-theme", &mode.theme())?;
 
     if opts.icons {
-        set_string("org.cinnamon.desktop.interface", "icon-theme", &mode.icons())?;
+        set_string(
+            "org.cinnamon.desktop.interface",
+            "icon-theme",
+            &mode.icons(),
+        )?;
         set_string("org.gnome.desktop.interface", "icon-theme", &mode.icons())?;
     }
 

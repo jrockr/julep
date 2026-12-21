@@ -32,7 +32,11 @@ pub fn collect() -> Vec<DriverRow> {
         (None, true) => (State::Warn, "hardware present, driver not loaded".into()),
         (None, false) => (State::Info, "no NVIDIA hardware".into()),
     };
-    rows.push(DriverRow { name: "NVIDIA GPU", detail, state });
+    rows.push(DriverRow {
+        name: "NVIDIA GPU",
+        detail,
+        state,
+    });
 
     // AMD P-State
     let pstate = fs::read_to_string("/sys/devices/system/cpu/amd_pstate/status")
@@ -41,14 +45,22 @@ pub fn collect() -> Vec<DriverRow> {
     rows.push(DriverRow {
         name: "AMD P-State",
         detail: pstate.clone().unwrap_or_else(|| "not exposed".into()),
-        state: if pstate.as_deref() == Some("active") { State::Ok } else { State::Warn },
+        state: if pstate.as_deref() == Some("active") {
+            State::Ok
+        } else {
+            State::Warn
+        },
     });
 
     // asus-wmi
     let asus = Path::new("/sys/module/asus_wmi").exists();
     rows.push(DriverRow {
         name: "ASUS WMI",
-        detail: if asus { "loaded · hotkeys available".into() } else { "not loaded".into() },
+        detail: if asus {
+            "loaded · hotkeys available".into()
+        } else {
+            "not loaded".into()
+        },
         state: if asus { State::Ok } else { State::Warn },
     });
 
@@ -59,7 +71,11 @@ pub fn collect() -> Vec<DriverRow> {
         .unwrap_or_default();
     rows.push(DriverRow {
         name: "Keyboard backlight",
-        detail: if led { format!("asus::kbd_backlight · level {level}") } else { "not exposed".into() },
+        detail: if led {
+            format!("asus::kbd_backlight · level {level}")
+        } else {
+            "not exposed".into()
+        },
         state: if led { State::Ok } else { State::Warn },
     });
 
@@ -67,7 +83,11 @@ pub fn collect() -> Vec<DriverRow> {
     let fwupd = Path::new("/usr/bin/fwupdmgr").exists();
     rows.push(DriverRow {
         name: "Firmware updates",
-        detail: if fwupd { "fwupd · use Check for updates".into() } else { "fwupd not installed".into() },
+        detail: if fwupd {
+            "fwupd · use Check for updates".into()
+        } else {
+            "fwupd not installed".into()
+        },
         state: if fwupd { State::Info } else { State::Missing },
     });
 
@@ -81,7 +101,11 @@ pub fn collect() -> Vec<DriverRow> {
         .unwrap_or(false);
     rows.push(DriverRow {
         name: "AULA F108Pro",
-        detail: if aula { "connected".into() } else { "not connected".into() },
+        detail: if aula {
+            "connected".into()
+        } else {
+            "not connected".into()
+        },
         state: if aula { State::Ok } else { State::Info },
     });
 

@@ -36,7 +36,9 @@ fn dir_size(path: &Path) -> (u64, usize) {
         return (0, 0);
     };
     for entry in entries.flatten() {
-        let Ok(file_type) = entry.file_type() else { continue };
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
         if file_type.is_symlink() {
             continue;
         }
@@ -44,11 +46,11 @@ fn dir_size(path: &Path) -> (u64, usize) {
             let (b, i) = dir_size(&entry.path());
             bytes += b;
             items += i;
-        } else if file_type.is_file() {
-            if let Ok(meta) = entry.metadata() {
-                bytes += meta.len();
-                items += 1;
-            }
+        } else if file_type.is_file()
+            && let Ok(meta) = entry.metadata()
+        {
+            bytes += meta.len();
+            items += 1;
         }
     }
     (bytes, items)
@@ -61,7 +63,9 @@ fn old_files(path: &Path, cutoff: SystemTime) -> (u64, usize) {
         return (0, 0);
     };
     for entry in entries.flatten() {
-        let Ok(file_type) = entry.file_type() else { continue };
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
         if file_type.is_symlink() {
             continue;
         }
@@ -184,6 +188,94 @@ fn brew_cache() -> PathBuf {
         .unwrap_or_else(|| glib::home_dir().join(".cache/Homebrew"))
 }
 
+fn running_processes() -> Vec<String> {
+    let mut names = Vec::new();
+    if let Ok(entries) = fs::read_dir("/proc") {
+        for entry in entries.flatten() {
+            let pid = entry.file_name().to_string_lossy().into_owned();
+            if pid.chars().all(|c| c.is_ascii_digit())
+                && let Ok(comm) = fs::read_to_string(entry.path().join("comm"))
+            {
+                names.push(comm.trim().to_lowercase());
+            }
+        }
+    }
+    names
+}
+
+/// A cache directory is in use when its name belongs to a running app.
+pub(crate) fn cache_in_use(name: &str, processes: &[String]) -> bool {
+    let name = name.to_lowercase();
+    processes
+        .iter()
+        .any(|process| !process.is_empty() && name.contains(process.as_str()))
+}
+
+fn user_cache_size(cutoff: SystemTime) -> (u64, usize) {
+    let processes = running_processes();
+    let mut bytes = 0u64;
+    let mut items = 0usize;
+    let Ok(entries) = fs::read_dir(glib::home_dir().join(".cache")) else {
+        return (0, 0);
+    };
+    for entry in entries.flatten() {
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
+        if file_type.is_symlink() {
+            continue;
+        }
+        if file_type.is_dir() {
+            if cache_in_use(&entry.file_name().to_string_lossy(), &processes) {
+                continue;
+            }
+            let (b, i) = old_files(&entry.path(), cutoff);
+            bytes += b;
+            items += i;
+        } else if file_type.is_file()
+            && let Ok(meta) = entry.metadata()
+            && meta.modified().map(|m| m < cutoff).unwrap_or(false)
+        {
+            bytes += meta.len();
+            items += 1;
+        }
+    }
+    (bytes, items)
+}
+
+fn clean_user_cache(cutoff: SystemTime) -> (u64, usize) {
+    let processes = running_processes();
+    let mut bytes = 0u64;
+    let mut items = 0usize;
+    let Ok(entries) = fs::read_dir(glib::home_dir().join(".cache")) else {
+        return (0, 0);
+    };
+    for entry in entries.flatten() {
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
+        if file_type.is_symlink() {
+            continue;
+        }
+        if file_type.is_dir() {
+            if cache_in_use(&entry.file_name().to_string_lossy(), &processes) {
+                continue;
+            }
+            let (b, i) = remove_old_files(&entry.path(), cutoff);
+            bytes += b;
+            items += i;
+        } else if file_type.is_file()
+            && let Ok(meta) = entry.metadata()
+            && meta.modified().map(|m| m < cutoff).unwrap_or(false)
+            && fs::remove_file(entry.path()).is_ok()
+        {
+            bytes += meta.len();
+            items += 1;
+        }
+    }
+    (bytes, items)
+}
+
 pub fn scan() -> Vec<ScanResult> {
     let mut results = Vec::new();
 
@@ -220,7 +312,7 @@ pub fn scan() -> Vec<ScanResult> {
     let cutoff = SystemTime::now()
         .checked_sub(CACHE_MAX_AGE)
         .unwrap_or(SystemTime::UNIX_EPOCH);
-    let (cache_bytes, cache_items) = old_files(&glib::home_dir().join(".cache"), cutoff);
+    let (cache_bytes, cache_items) = user_cache_size(cutoff);
     results.push(ScanResult {
         id: TargetId::UserCache,
         name: "User cache",
@@ -270,7 +362,7 @@ fn target_size(id: TargetId) -> u64 {
         TargetId::AptCache => dir_size(Path::new("/var/cache/apt/archives")).0,
         TargetId::AutoRemove => package_size(&autoremove_packages()),
         TargetId::Journal => journal_bytes(),
-        TargetId::UserCache => old_files(&glib::home_dir().join(".cache"), cache_cutoff()).0,
+        TargetId::UserCache => user_cache_size(cache_cutoff()).0,
         TargetId::Thumbnails => dir_size(&glib::home_dir().join(".cache/thumbnails")).0,
         TargetId::BrewCache => dir_size(&brew_cache()).0,
     }
@@ -289,11 +381,7 @@ pub fn clean(ids: &[TargetId], log: &mut dyn FnMut(String)) -> CleanSummary {
             TargetId::AutoRemove => run_root(&["apt-get", "autoremove", "--purge", "-y"], log),
             TargetId::Journal => run_root(&["journalctl", "--vacuum-time=2weeks"], log),
             TargetId::UserCache => {
-                let cutoff = SystemTime::now()
-                    .checked_sub(CACHE_MAX_AGE)
-                    .unwrap_or(SystemTime::UNIX_EPOCH);
-                let (bytes, removed) =
-                    remove_old_files(&glib::home_dir().join(".cache"), cutoff);
+                let (bytes, removed) = clean_user_cache(cache_cutoff());
                 log(format!(
                     "user cache: removed {removed} files ({})",
                     human_size(bytes)
@@ -362,7 +450,9 @@ fn remove_old_files(path: &Path, cutoff: SystemTime) -> (u64, usize) {
         return (0, 0);
     };
     for entry in entries.flatten() {
-        let Ok(file_type) = entry.file_type() else { continue };
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
         if file_type.is_symlink() {
             continue;
         }
@@ -391,7 +481,9 @@ fn remove_contents(path: &Path) -> (u64, usize) {
         return (0, 0);
     };
     for entry in entries.flatten() {
-        let Ok(file_type) = entry.file_type() else { continue };
+        let Ok(file_type) = entry.file_type() else {
+            continue;
+        };
         let entry_path = entry.path();
         if file_type.is_dir() {
             let (b, i) = dir_size(&entry_path);
@@ -413,6 +505,16 @@ fn remove_contents(path: &Path) -> (u64, usize) {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn cache_dirs_of_running_apps_are_skipped() {
+        let processes = vec!["firefox".to_string(), "plank".to_string()];
+        assert!(!cache_in_use("mozilla", &processes));
+        assert!(cache_in_use("firefox", &processes));
+        assert!(cache_in_use("firefox-something", &processes));
+        assert!(!cache_in_use("pip", &processes));
+        assert!(!cache_in_use("anything", &[]));
+    }
 
     #[test]
     fn recovered_is_saturating_difference() {
@@ -454,7 +556,10 @@ mod tests {
     fn parses_human_size_units() {
         assert_eq!(parse_human_size("512"), Some(512));
         assert_eq!(parse_human_size("1K"), Some(1024));
-        assert_eq!(parse_human_size("1.5G"), Some(1024 * 1024 * 1024 + 512 * 1024 * 1024));
+        assert_eq!(
+            parse_human_size("1.5G"),
+            Some(1024 * 1024 * 1024 + 512 * 1024 * 1024)
+        );
         assert_eq!(parse_human_size("junk"), None);
     }
 }

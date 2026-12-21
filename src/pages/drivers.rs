@@ -3,10 +3,10 @@ use std::time::Duration;
 
 use adw::prelude::*;
 use adw::{ActionRow, PreferencesGroup, PreferencesPage};
-use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
+use gtk::{Box, Button, Label, Orientation, ScrolledWindow, TextView, glib};
 
-use crate::backend::drivers::{self, State};
 use crate::backend::compat;
+use crate::backend::drivers::{self, State};
 
 fn state_class(state: State) -> &'static str {
     match state {

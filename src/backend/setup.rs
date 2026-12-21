@@ -99,23 +99,35 @@ fn push(log: &mut Vec<String>, ok: bool, ok_msg: String, err: String) {
 pub fn check_all() -> Vec<Component> {
     let mode = dconf::current_mode();
     let theme_ok = is_mac(dconf::get_string("org.cinnamon.theme", "name"))
-        && is_mac(dconf::get_string("org.cinnamon.desktop.interface", "gtk-theme"))
-        && is_mac(dconf::get_string("org.cinnamon.desktop.wm.preferences", "theme"));
-    let icons_ok = is_mac(dconf::get_string("org.cinnamon.desktop.interface", "icon-theme"))
-        && dconf::get_string("org.cinnamon.desktop.interface", "cursor-theme").as_deref()
-            == Some("WhiteSur-cursors");
+        && is_mac(dconf::get_string(
+            "org.cinnamon.desktop.interface",
+            "gtk-theme",
+        ))
+        && is_mac(dconf::get_string(
+            "org.cinnamon.desktop.wm.preferences",
+            "theme",
+        ));
+    let icons_ok = is_mac(dconf::get_string(
+        "org.cinnamon.desktop.interface",
+        "icon-theme",
+    )) && dconf::get_string("org.cinnamon.desktop.interface", "cursor-theme")
+        .as_deref()
+        == Some("WhiteSur-cursors");
     let buttons_ok = dconf::get_string("org.cinnamon.desktop.wm.preferences", "button-layout")
         .as_deref()
         == Some("close,minimize,maximize:");
     let panel = dconf::get_strv("org.cinnamon", "panels-enabled");
     let height = dconf::get_strv("org.cinnamon", "panels-height");
-    let panel_ok = panel.iter().any(|p| p.ends_with(":top"))
-        && height.iter().any(|h| h.ends_with(":28"));
+    let panel_ok =
+        panel.iter().any(|p| p.ends_with(":top")) && height.iter().any(|h| h.ends_with(":28"));
 
     vec![
         Component {
             name: "Desktop theme",
-            description: format!("GTK, Cinnamon and window borders · MacTahoe-{}", mode.name()),
+            description: format!(
+                "GTK, Cinnamon and window borders · MacTahoe-{}",
+                mode.name()
+            ),
             status: status(theme_ok, false),
         },
         Component {
@@ -147,7 +159,9 @@ pub fn check_all() -> Vec<Component> {
             name: "Plank dock",
             description: "MacTahoe dock theme · running".into(),
             status: status(
-                dconf::plank_theme().map(|t| t.starts_with("MacTahoe")).unwrap_or(false)
+                dconf::plank_theme()
+                    .map(|t| t.starts_with("MacTahoe"))
+                    .unwrap_or(false)
                     && plank_running(),
                 false,
             ),
@@ -169,8 +183,18 @@ pub fn apply_all() -> Vec<String> {
     let mut log = Vec::new();
 
     match dconf::apply(mode, &ApplyOptions::default()) {
-        Ok(()) => push(&mut log, true, format!("theme: {} applied", mode.theme()), String::new()),
-        Err(err) => push(&mut log, false, String::new(), format!("theme: FAILED {err}")),
+        Ok(()) => push(
+            &mut log,
+            true,
+            format!("theme: {} applied", mode.theme()),
+            String::new(),
+        ),
+        Err(err) => push(
+            &mut log,
+            false,
+            String::new(),
+            format!("theme: FAILED {err}"),
+        ),
     }
 
     match dconf::set_string(
@@ -178,23 +202,41 @@ pub fn apply_all() -> Vec<String> {
         "button-layout",
         "close,minimize,maximize:",
     ) {
-        Ok(()) => push(&mut log, true, "buttons: traffic lights on the left".into(), String::new()),
-        Err(err) => push(&mut log, false, String::new(), format!("buttons: FAILED {err}")),
+        Ok(()) => push(
+            &mut log,
+            true,
+            "buttons: traffic lights on the left".into(),
+            String::new(),
+        ),
+        Err(err) => push(
+            &mut log,
+            false,
+            String::new(),
+            format!("buttons: FAILED {err}"),
+        ),
     }
 
     match dconf::set_strv("org.cinnamon", "panels-enabled", &["1:0:top"])
         .and_then(|()| dconf::set_strv("org.cinnamon", "panels-height", &["1:28"]))
     {
         Ok(()) => push(&mut log, true, "panel: top · 28px".into(), String::new()),
-        Err(err) => push(&mut log, false, String::new(), format!("panel: FAILED {err}")),
+        Err(err) => push(
+            &mut log,
+            false,
+            String::new(),
+            format!("panel: FAILED {err}"),
+        ),
     }
 
     // CSS tweaks
     let css_path = home().join(format!(".themes/{}/cinnamon/cinnamon.css", mode.theme()));
     match fs::read_to_string(&css_path) {
-        Ok(content) if content.contains(CSS_MARKER) => {
-            push(&mut log, true, "css: tweaks already present".into(), String::new())
-        }
+        Ok(content) if content.contains(CSS_MARKER) => push(
+            &mut log,
+            true,
+            "css: tweaks already present".into(),
+            String::new(),
+        ),
         Ok(content) => {
             let block = match mode {
                 Mode::Dark => TWEAKS_DARK,
@@ -214,19 +256,49 @@ pub fn apply_all() -> Vec<String> {
         let _ = fs::create_dir_all(dir);
     }
     match fs::write(&icon_path, APPLE_SVG) {
-        Ok(()) => push(&mut log, true, "menu icon: apple logo installed".into(), String::new()),
-        Err(err) => push(&mut log, false, String::new(), format!("menu icon: FAILED {err}")),
+        Ok(()) => push(
+            &mut log,
+            true,
+            "menu icon: apple logo installed".into(),
+            String::new(),
+        ),
+        Err(err) => push(
+            &mut log,
+            false,
+            String::new(),
+            format!("menu icon: FAILED {err}"),
+        ),
     }
     let json_path = home().join(MENU_JSON_PATH);
     match fs::read_to_string(&json_path) {
         Ok(content) => match patch_menu_icon(&content, "apple-logo") {
             Some(patched) => match fs::write(&json_path, patched) {
-                Ok(()) => push(&mut log, true, "menu icon: set to apple-logo (restart Cinnamon to see it)".into(), String::new()),
-                Err(err) => push(&mut log, false, String::new(), format!("menu icon: FAILED {err}")),
+                Ok(()) => push(
+                    &mut log,
+                    true,
+                    "menu icon: set to apple-logo (restart Cinnamon to see it)".into(),
+                    String::new(),
+                ),
+                Err(err) => push(
+                    &mut log,
+                    false,
+                    String::new(),
+                    format!("menu icon: FAILED {err}"),
+                ),
             },
-            None => push(&mut log, true, "menu icon: already apple-logo".into(), String::new()),
+            None => push(
+                &mut log,
+                true,
+                "menu icon: already apple-logo".into(),
+                String::new(),
+            ),
         },
-        Err(err) => push(&mut log, false, String::new(), format!("menu icon: FAILED {err}")),
+        Err(err) => push(
+            &mut log,
+            false,
+            String::new(),
+            format!("menu icon: FAILED {err}"),
+        ),
     }
 
     // Ulauncher
@@ -238,11 +310,26 @@ pub fn apply_all() -> Vec<String> {
             }
             let entry = "[Desktop Entry]\nType=Application\nName=Ulauncher\nComment=Application launcher\nExec=ulauncher --hide-window\nTerminal=false\nX-GNOME-Autostart-enabled=true\n";
             match fs::write(&autostart, entry) {
-                Ok(()) => push(&mut log, true, "ulauncher: autostart entry written".into(), String::new()),
-                Err(err) => push(&mut log, false, String::new(), format!("ulauncher: FAILED {err}")),
+                Ok(()) => push(
+                    &mut log,
+                    true,
+                    "ulauncher: autostart entry written".into(),
+                    String::new(),
+                ),
+                Err(err) => push(
+                    &mut log,
+                    false,
+                    String::new(),
+                    format!("ulauncher: FAILED {err}"),
+                ),
             }
         } else {
-            push(&mut log, true, "ulauncher: autostart present".into(), String::new());
+            push(
+                &mut log,
+                true,
+                "ulauncher: autostart present".into(),
+                String::new(),
+            );
         }
         if !ulauncher_running() && std::env::var("DISPLAY").is_ok() {
             let _ = Command::new("ulauncher").arg("--hide-window").spawn();
@@ -263,7 +350,11 @@ fn patch_menu_icon(content: &str, icon: &str) -> Option<String> {
     if &content[value_start..value_end] == icon {
         return None;
     }
-    Some(format!("{}{icon}{}", &content[..value_start], &content[value_end..]))
+    Some(format!(
+        "{}{icon}{}",
+        &content[..value_start],
+        &content[value_end..]
+    ))
 }
 
 #[cfg(test)]

@@ -41,7 +41,13 @@ pub const PRESETS: &[Preset] = &[
         id: PresetId::Office,
         name: "Office & docs",
         description: "LibreOffice suite, Thunderbird, Simple Scan, Drawing, Thingy",
-        patterns: &["libreoffice*", "thunderbird", "simple-scan", "drawing", "thingy"],
+        patterns: &[
+            "libreoffice*",
+            "thunderbird",
+            "simple-scan",
+            "drawing",
+            "thingy",
+        ],
     },
     Preset {
         id: PresetId::Media,

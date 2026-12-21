@@ -5,7 +5,7 @@ use std::time::Duration;
 
 use adw::prelude::*;
 use adw::{ActionRow, AlertDialog, PreferencesGroup, PreferencesPage};
-use gtk::{glib, Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView};
+use gtk::{Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView, glib};
 
 use crate::backend::cleaner::{self, TargetId};
 use crate::backend::compat;
@@ -156,8 +156,10 @@ pub fn build() -> PreferencesPage {
                                     buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
                                 }
                                 Msg::Done(bytes) => {
-                                    let body =
-                                        format!("Recovered {} of disk space", cleaner::human_size(bytes));
+                                    let body = format!(
+                                        "Recovered {} of disk space",
+                                        cleaner::human_size(bytes)
+                                    );
                                     status.set_text(&body);
                                     let notification = gtk::gio::Notification::new("Julep");
                                     notification.set_title("Optimization complete");

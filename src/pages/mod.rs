@@ -5,8 +5,8 @@ pub mod info;
 pub mod setup;
 pub mod theme;
 
-use adw::prelude::*;
 use adw::AlertDialog;
+use adw::prelude::*;
 use gtk::gio;
 
 /// Ask before executing an action. Runs `action` only when the user confirms.
