@@ -7,6 +7,7 @@ Stable requirement IDs for Julep. Status: **Done** (implemented and merged),
 |---|---|---|---|
 | REQ-GUI-001 | The app is a GTK4 + libadwaita window with a sidebar of six tools: Theme, Setup, Cleaner, Debloat, System Info, Drivers | Verified | `src/gui/` |
 | REQ-GUI-002 | The UI is mac-inspired and follows the system dark/light theme | Verified | `docs/UI-GUIDELINES.md` |
+| REQ-GUI-003 | An About dialog (name, version, icon, description) is reachable from the headerbar menu | Done | `src/gui/window.rs` |
 | REQ-CLI-001 | The CLI mirrors every GUI feature: `theme`, `setup`, `clean`, `debloat`, `info`, `drivers` | Verified | `src/main.rs` |
 | REQ-THM-001 | Switch the desktop between MacTahoe Dark and Light (theme, window borders, GTK) | Verified | `src/backend/dconf.rs` |
 | REQ-THM-002 | A dropdown lists the installed MacTahoe variants | Done | `src/pages/theme.rs` |
@@ -23,6 +24,7 @@ Stable requirement IDs for Julep. Status: **Done** (implemented and merged),
 | REQ-DEB-001 | Debloat presets show every package with size and a checkbox | Verified | `src/backend/debloat.rs` |
 | REQ-DEB-002 | Presets never remove protected core packages (checked by apt simulation) | Verified | `src/backend/debloat.rs` |
 | REQ-DEB-003 | Removal is confirmed and executed via pkexec | Done | `src/pages/debloat.rs` |
+| REQ-DEB-004 | Debloat offers Select all / Select none | Done | `src/pages/debloat.rs` |
 | REQ-INF-001 | System info shows OS, kernel, CPU, GPU, memory, disk, battery, uptime | Verified | `src/backend/system.rs` |
 | REQ-DRV-001 | Drivers shows NVIDIA, amd_pstate, asus-wmi, backlight, fwupd, AULA status | Verified | `src/backend/drivers.rs` |
 | REQ-DRV-002 | The firmware check is confirmed and run via pkexec | Done | `src/pages/drivers.rs` |

@@ -65,15 +65,41 @@ pub fn build() -> PreferencesPage {
     log_group.add(&log_scroll);
     page.add(&log_group);
 
+    let select_all = Button::with_label("Select all");
+    select_all.add_css_class("pill");
+    let select_none = Button::with_label("Select none");
+    select_none.add_css_class("pill");
     let remove = Button::with_label("Remove selected");
     remove.add_css_class("destructive-action");
     remove.add_css_class("pill");
     let actions = Box::new(Orientation::Horizontal, 8);
     actions.set_halign(gtk::Align::End);
+    actions.append(&select_all);
+    actions.append(&select_none);
     actions.append(&remove);
     let action_group = PreferencesGroup::new();
     action_group.add(&actions);
     page.add(&action_group);
+
+    select_all.connect_clicked({
+        let checks = checks.clone();
+        move |_| {
+            for (_, check) in checks.borrow().iter() {
+                if check.is_sensitive() {
+                    check.set_active(true);
+                }
+            }
+        }
+    });
+
+    select_none.connect_clicked({
+        let checks = checks.clone();
+        move |_| {
+            for (_, check) in checks.borrow().iter() {
+                check.set_active(false);
+            }
+        }
+    });
 
     remove.connect_clicked({
         let checks = checks.clone();
