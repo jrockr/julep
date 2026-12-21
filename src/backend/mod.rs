@@ -1,4 +1,5 @@
 pub mod cleaner;
+pub mod compat;
 pub mod dconf;
 pub mod debloat;
 pub mod drivers;

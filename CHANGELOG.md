@@ -6,6 +6,60 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-21
+
+First stable release - all v1 acceptance criteria met (see 0.1.0 … 0.5.0 for the full history).
+
+### Added
+
+- Complete GTK4 GUI with six tool pages and a CLI mirroring every feature
+- MacTahoe theme management, setup re-apply, cleaner, debloat, system info, drivers
+- Compatibility checks, confirmations before every action, desktop notifications
+- `.deb` packaging with polkit action, desktop entry and app icon
+
+
+## [0.5.0] - 2026-12-21
+
+### Added
+
+- About dialog (name, version, icon, description) from the headerbar menu
+- Select all / Select none buttons on the Debloat page
+
+## [0.4.0] - 2026-12-21
+
+### Added
+
+- Compatibility checks: unsupported environment features are reported in the Setup page and their controls are greyed out (theme apply, dock/icon sync, brew cleanup, debloat presets with protected-package conflicts, firmware check)
+
+## [0.3.1] - 2026-12-21
+
+### Added
+
+- Requirements register with stable requirement IDs (`docs/REQUIREMENTS.md`)
+- Dark-mode panel glass in the MacTahoe tweaks
+
+## [0.3.0] - 2026-12-21
+
+### Added
+
+- Theme dropdown listing the installed MacTahoe variants
+- Desktop notification with recovered disk space when an optimization completes
+- Confirmation before every action: GUI dialogs for Apply/Refresh/Clean/Remove/Check, `--yes` prompts in the CLI
+- `julep setup --check` status output
+- Per-feature documentation in `docs/features/`
+
+### Fixed
+
+- Setup Check updates every component badge in place; Refresh re-applies and then re-checks
+
+## [0.2.0] - 2026-12-21
+
+### Added
+
+- Packaging: `.deb` build script (`packaging/build-deb.sh`), desktop entry, hicolor app icon and polkit policy
+- Hidden `julep __run` helper so pkexec prompts show the Julep polkit action instead of a generic exec
+- Custom Julep app icon (mint leaf on a glass tile, all hicolor sizes)
+
 ## [0.1.0] - 2026-12-21
 
 First v1 release - all six tool pages and their CLI commands (full list in 0.1.0-alpha.1 … 0.1.0-alpha.5).

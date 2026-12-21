@@ -1,31 +1,36 @@
 use adw::prelude::*;
-use adw::{ActionRow, PreferencesGroup, PreferencesPage, SwitchRow};
-use gtk::{Box, Button, Label, Orientation, ToggleButton};
+use adw::{ActionRow, ComboRow, PreferencesGroup, PreferencesPage, SwitchRow};
+use gtk::{Button, Label, StringList};
 
-use crate::backend::dconf::{self, ApplyOptions, Mode};
+use crate::backend::dconf::{self, ApplyOptions};
+use crate::backend::compat;
+use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
     let page = PreferencesPage::new();
 
-    // --- Appearance: dark/light choice
+    let variants = dconf::installed_modes();
+    let names: Vec<String> = variants.iter().map(|mode| mode.theme()).collect();
+
     let current = ActionRow::builder()
         .title("Current")
         .subtitle(format!("Current: {}", dconf::current_mode().theme()))
         .build();
 
     let appearance = PreferencesGroup::builder().title("Appearance").build();
-    let cards = Box::new(Orientation::Horizontal, 0);
-    cards.add_css_class("linked");
-    let dark = ToggleButton::with_label("Dark");
-    let light = ToggleButton::with_label("Light");
-    light.set_group(Some(&dark));
-    match dconf::current_mode() {
-        Mode::Dark => dark.set_active(true),
-        Mode::Light => light.set_active(true),
+    let combo = ComboRow::builder()
+        .title("Theme")
+        .model(&StringList::new(
+            &names.iter().map(String::as_str).collect::<Vec<_>>(),
+        ))
+        .build();
+    if let Some(index) = variants
+        .iter()
+        .position(|mode| *mode == dconf::current_mode())
+    {
+        combo.set_selected(index as u32);
     }
-    cards.append(&dark);
-    cards.append(&light);
-    appearance.add(&cards);
+    appearance.add(&combo);
     appearance.add(&current);
     page.add(&appearance);
 
@@ -50,25 +55,49 @@ pub fn build() -> PreferencesPage {
     action.add(&status);
     page.add(&action);
 
+    // Compatibility: grey out what this machine cannot do
+    if variants.is_empty() {
+        combo.set_sensitive(false);
+        apply.set_sensitive(false);
+        status.set_text("MacTahoe theme not installed");
+    }
+    if !compat::plank_available() {
+        dock.set_sensitive(false);
+    }
+    if !compat::mactahoe_icons_available() {
+        icons.set_sensitive(false);
+    }
+
     apply.connect_clicked({
-        let dark = dark.clone();
+        let variants = variants.clone();
+        let combo = combo.clone();
         let icons = icons.clone();
         let dock = dock.clone();
         let wallpaper = wallpaper.clone();
         let status = status.clone();
         let current = current.clone();
         move |_| {
-            let mode = if dark.is_active() { Mode::Dark } else { Mode::Light };
+            let Some(mode) = variants.get(combo.selected() as usize).copied() else {
+                return;
+            };
             let opts = ApplyOptions {
                 icons: icons.is_active(),
                 dock: dock.is_active(),
                 wallpaper: wallpaper.is_active(),
             };
-            match dconf::apply(mode, &opts) {
-                Ok(()) => status.set_text(&format!("Applied {}.", mode.theme())),
-                Err(err) => status.set_text(&format!("Failed: {err}")),
-            }
-            current.set_subtitle(&format!("Current: {}", dconf::current_mode().theme()));
+            let status = status.clone();
+            let current = current.clone();
+            confirm(
+                "Apply theme?",
+                &format!("Switch the desktop to {}?", mode.theme()),
+                move || {
+                    match dconf::apply(mode, &opts) {
+                        Ok(()) => status.set_text(&format!("Applied {}.", mode.theme())),
+                        Err(err) => status.set_text(&format!("Failed: {err}")),
+                    }
+                    current.set_subtitle(&format!("Current: {}", dconf::current_mode().theme()));
+                },
+            );
         }
     });
 

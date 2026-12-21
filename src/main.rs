@@ -18,9 +18,19 @@ enum Command {
     Theme {
         /// dark, light, or omit to toggle
         mode: Option<ThemeMode>,
+        /// Skip the confirmation prompt
+        #[arg(long)]
+        yes: bool,
     },
     /// Re-apply the full MacTahoe look (themes, panel glass, dock, launcher)
-    Setup,
+    Setup {
+        /// Only show the component status
+        #[arg(long)]
+        check: bool,
+        /// Skip the confirmation prompt
+        #[arg(long)]
+        yes: bool,
+    },
     /// Clean the system (apt, journal, caches, flatpak, brew)
     Clean {
         /// Only show what would be removed
@@ -44,6 +54,12 @@ enum Command {
         #[arg(long)]
         check: bool,
     },
+    /// Internal: run a command as root (used by pkexec)
+    #[command(name = "__run", hide = true)]
+    Run {
+        #[arg(trailing_var_arg = true, allow_hyphen_values = true)]
+        argv: Vec<String>,
+    },
 }
 
 #[derive(Clone, Copy, ValueEnum)]
@@ -60,14 +76,26 @@ fn main() -> gtk::glib::ExitCode {
     }
 }
 
+fn ask(prompt: &str) -> bool {
+    print!("{prompt} [y/N] ");
+    let _ = std::io::Write::flush(&mut std::io::stdout());
+    let mut answer = String::new();
+    let _ = std::io::stdin().read_line(&mut answer);
+    matches!(answer.trim(), "y" | "Y" | "yes")
+}
+
 fn handle_cli(command: Command) -> gtk::glib::ExitCode {
     match command {
-        Command::Theme { mode } => {
+        Command::Theme { mode, yes } => {
             let mode = match mode {
                 Some(ThemeMode::Dark) => backend::dconf::Mode::Dark,
                 Some(ThemeMode::Light) => backend::dconf::Mode::Light,
                 None => backend::dconf::current_mode().other(),
             };
+            if !yes && !ask(&format!("Apply {}?", mode.theme())) {
+                println!("cancelled");
+                return gtk::glib::ExitCode::SUCCESS;
+            }
             match backend::dconf::apply(mode, &backend::dconf::ApplyOptions::default()) {
                 Ok(()) => {
                     println!("theme: {}", mode.theme());
@@ -79,7 +107,22 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
                 }
             }
         }
-        Command::Setup => {
+        Command::Setup { check, yes } => {
+            if check {
+                for component in backend::setup::check_all() {
+                    println!(
+                        "[{:<13}] {:<24} {}",
+                        component.status.label(),
+                        component.name,
+                        component.description
+                    );
+                }
+                return gtk::glib::ExitCode::SUCCESS;
+            }
+            if !yes && !ask("Re-apply the MacTahoe look?") {
+                println!("cancelled");
+                return gtk::glib::ExitCode::SUCCESS;
+            }
             for line in backend::setup::apply_all() {
                 println!("{line}");
             }
@@ -191,6 +234,22 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
                 backend::drivers::fwupd_check(&mut |line| println!("{line}"));
             }
             gtk::glib::ExitCode::SUCCESS
+        }
+        Command::Run { argv } => {
+            let root = std::fs::metadata("/proc/self")
+                .map(|meta| std::os::unix::fs::MetadataExt::uid(&meta) == 0)
+                .unwrap_or(false);
+            if !root {
+                eprintln!("__run is an internal helper and only runs as root");
+                return gtk::glib::ExitCode::FAILURE;
+            }
+            let Some((program, args)) = argv.split_first() else {
+                return gtk::glib::ExitCode::FAILURE;
+            };
+            match std::process::Command::new(program).args(args).status() {
+                Ok(status) if status.success() => gtk::glib::ExitCode::SUCCESS,
+                _ => gtk::glib::ExitCode::FAILURE,
+            }
         }
     }
 }

@@ -121,6 +121,18 @@ pub fn current_mode() -> Mode {
     if name.contains("Light") { Mode::Light } else { Mode::Dark }
 }
 
+/// MacTahoe variants actually installed in ~/.themes (Dark first).
+pub fn installed_modes() -> Vec<Mode> {
+    [Mode::Dark, Mode::Light]
+        .into_iter()
+        .filter(|mode| {
+            glib::home_dir()
+                .join(format!(".themes/{}/cinnamon/cinnamon.css", mode.theme()))
+                .exists()
+        })
+        .collect()
+}
+
 pub fn apply(mode: Mode, opts: &ApplyOptions) -> Result<(), String> {
     set_string("org.cinnamon.theme", "name", &mode.theme())?;
     set_string("org.cinnamon.desktop.interface", "gtk-theme", &mode.theme())?;

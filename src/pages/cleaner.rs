@@ -8,6 +8,12 @@ use adw::{ActionRow, AlertDialog, PreferencesGroup, PreferencesPage};
 use gtk::{glib, Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::cleaner::{self, TargetId};
+use crate::backend::compat;
+
+enum Msg {
+    Line(String),
+    Done(u64),
+}
 
 pub fn build() -> PreferencesPage {
     let page = PreferencesPage::new();
@@ -66,6 +72,11 @@ pub fn build() -> PreferencesPage {
                 let check = CheckButton::new();
                 check.set_active(result.size_bytes > 0);
                 check.set_valign(gtk::Align::Center);
+                if !compat::target_available(result.id) {
+                    check.set_sensitive(false);
+                    check.set_active(false);
+                    row.set_sensitive(false);
+                }
                 row.add_prefix(&check);
                 let size = Label::new(Some(&cleaner::human_size(result.size_bytes)));
                 size.add_css_class("dim-label");
@@ -92,7 +103,8 @@ pub fn build() -> PreferencesPage {
         let populate = populate.clone();
         let clean_button = clean_button.clone();
         let buffer = log_view.buffer();
-        move |button| {
+        let status = status.clone();
+        move |_| {
             let ids: Vec<TargetId> = checks
                 .borrow()
                 .iter()
@@ -115,6 +127,7 @@ pub fn build() -> PreferencesPage {
             let populate = populate.clone();
             let clean_button = clean_button.clone();
             let buffer = buffer.clone();
+            let status = status.clone();
             dialog.choose(
                 None::<&gtk::Window>,
                 None::<&gtk::gio::Cancellable>,
@@ -123,25 +136,35 @@ pub fn build() -> PreferencesPage {
                         return;
                     }
                     let ids = ids.clone();
-                    let (tx, rx) = mpsc::channel::<Option<String>>();
+                    let (tx, rx) = mpsc::channel::<Msg>();
                     std::thread::spawn(move || {
-                        cleaner::clean(&ids, &mut |line| {
-                            let _ = tx.send(Some(line));
+                        let summary = cleaner::clean(&ids, &mut |line| {
+                            let _ = tx.send(Msg::Line(line));
                         });
-                        let _ = tx.send(None);
+                        let _ = tx.send(Msg::Done(summary.bytes));
                     });
 
                     let buffer = buffer.clone();
                     let populate = populate.clone();
                     let clean_button = clean_button.clone();
+                    let status = status.clone();
                     clean_button.set_sensitive(false);
                     glib::timeout_add_local(Duration::from_millis(100), move || {
                         while let Ok(message) = rx.try_recv() {
                             match message {
-                                Some(line) => {
+                                Msg::Line(line) => {
                                     buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
                                 }
-                                None => {
+                                Msg::Done(bytes) => {
+                                    let body =
+                                        format!("Recovered {} of disk space", cleaner::human_size(bytes));
+                                    status.set_text(&body);
+                                    let notification = gtk::gio::Notification::new("Julep");
+                                    notification.set_title("Optimization complete");
+                                    notification.set_body(Some(&body));
+                                    if let Some(app) = gtk::gio::Application::default() {
+                                        app.send_notification(Some("julep-clean"), &notification);
+                                    }
                                     populate();
                                     return glib::ControlFlow::Break;
                                 }
@@ -151,7 +174,6 @@ pub fn build() -> PreferencesPage {
                     });
                 },
             );
-            let _ = button;
         }
     });
 

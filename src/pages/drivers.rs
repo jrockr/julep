@@ -6,6 +6,7 @@ use adw::{ActionRow, PreferencesGroup, PreferencesPage};
 use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::drivers::{self, State};
+use crate::backend::compat;
 
 fn state_class(state: State) -> &'static str {
     match state {
@@ -45,6 +46,10 @@ pub fn build() -> PreferencesPage {
 
     let check = Button::with_label("Check firmware updates");
     check.add_css_class("pill");
+    if !compat::fwupd_available() {
+        check.set_sensitive(false);
+        check.set_tooltip_text(Some("fwupdmgr is not installed"));
+    }
     let actions = Box::new(Orientation::Horizontal, 8);
     actions.set_halign(gtk::Align::End);
     actions.append(&check);
@@ -55,25 +60,32 @@ pub fn build() -> PreferencesPage {
     check.connect_clicked({
         let buffer = log_view.buffer();
         move |_| {
-            let (tx, rx) = mpsc::channel::<Option<String>>();
-            std::thread::spawn(move || {
-                drivers::fwupd_check(&mut |line| {
-                    let _ = tx.send(Some(line));
-                });
-                let _ = tx.send(None);
-            });
             let buffer = buffer.clone();
-            glib::timeout_add_local(Duration::from_millis(100), move || {
-                while let Ok(message) = rx.try_recv() {
-                    match message {
-                        Some(line) => {
-                            buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
+            crate::pages::confirm(
+                "Check firmware updates?",
+                "Runs fwupdmgr with administrator rights.",
+                move || {
+                    let (tx, rx) = mpsc::channel::<Option<String>>();
+                    std::thread::spawn(move || {
+                        drivers::fwupd_check(&mut |line| {
+                            let _ = tx.send(Some(line));
+                        });
+                        let _ = tx.send(None);
+                    });
+                    let buffer = buffer.clone();
+                    glib::timeout_add_local(Duration::from_millis(100), move || {
+                        while let Ok(message) = rx.try_recv() {
+                            match message {
+                                Some(line) => {
+                                    buffer.insert(&mut buffer.end_iter(), &format!("{line}\n"));
+                                }
+                                None => return glib::ControlFlow::Break,
+                            }
                         }
-                        None => return glib::ControlFlow::Break,
-                    }
-                }
-                glib::ControlFlow::Continue
-            });
+                        glib::ControlFlow::Continue
+                    });
+                },
+            );
         }
     });
 
