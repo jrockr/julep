@@ -26,6 +26,12 @@ src/
 └── utils/           logging, size formatting
 ```
 
+## Testing
+
+- Every backend parser and pure function gets unit tests (`#[cfg(test)]`
+  in the same module) - `cargo test` must pass before a phase is merged
+- GTK-dependent code stays thin so the logic is testable without a display
+
 ## Rules
 
 - **One direction of data**: pages call backend functions, never shell out

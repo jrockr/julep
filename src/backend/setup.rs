@@ -253,5 +253,39 @@ fn patch_menu_icon(content: &str, icon: &str) -> Option<String> {
     if &content[value_start..value_end] == icon {
         return None;
     }
-    Some(format!("{}\"{icon}\"{}", &content[..value_start], &content[value_end..]))
+    Some(format!("{}{icon}{}", &content[..value_start], &content[value_end..]))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const SAMPLE: &str = r#"{
+    "menu-icon": {
+        "type": "iconfilechooser",
+        "value": "linuxmint-logo-ring-symbolic"
+    },
+    "menu-label": {
+        "value": "keep me"
+    }
+}"#;
+
+    #[test]
+    fn patches_only_the_menu_icon_value() {
+        let patched = patch_menu_icon(SAMPLE, "apple-logo").expect("should patch");
+        assert!(patched.contains("\"value\": \"apple-logo\""));
+        assert!(patched.contains("\"value\": \"keep me\""));
+        assert!(!patched.contains("linuxmint-logo-ring-symbolic"));
+    }
+
+    #[test]
+    fn no_change_when_already_set() {
+        let already = SAMPLE.replace("linuxmint-logo-ring-symbolic", "apple-logo");
+        assert!(patch_menu_icon(&already, "apple-logo").is_none());
+    }
+
+    #[test]
+    fn no_change_when_key_missing() {
+        assert!(patch_menu_icon("{}", "apple-logo").is_none());
+    }
 }
