@@ -55,4 +55,4 @@ julep drivers
 
 ## License
 
-TBD
+MIT - see [`LICENSE`](LICENSE).
