@@ -2,6 +2,7 @@
 name = "julep"
 version = "1.0.1"
 edition = "2024"
+license = "MIT"
 
 [dependencies]
 clap = { version = "4.6.10", features = ["derive"] }

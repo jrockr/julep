@@ -27,6 +27,7 @@ pub fn new_window(app: &adw::Application) -> ApplicationWindow {
                 .version(env!("CARGO_PKG_VERSION"))
                 .comments("Mac-inspired desktop toolbox for Linux Mint")
                 .developer_name("Joydeep Majumdar")
+                .license_type(gtk::License::MitX11)
                 .build();
             dialog.present(Some(&window));
         }
