@@ -45,6 +45,9 @@ julep drivers
   `release/*`, `hotfix/*`
 - Conventional Commits, SemVer tags (`v0.1.0`)
 - [`CHANGELOG.md`](CHANGELOG.md) follows Keep a Changelog
+- Release ritual after **every** merged phase: move `Unreleased` into a new
+  `[x.y.z]` section, bump `Cargo.toml`, commit `chore(release): vX.Y.Z`, add
+  an annotated tag `vX.Y.Z`
 - Specs: [`docs/SPEC.md`](docs/SPEC.md), architecture in
   [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
 
