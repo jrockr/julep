@@ -1,0 +1,53 @@
+# Julep
+
+A Mac-inspired desktop toolbox for Linux Mint (Cinnamon) - applies the
+macOS-like look and keeps the machine healthy.
+
+> Named after the mint julep. The UX draft lives in [`design/`](design/) -
+> 6 tool pages in dark and light (`design/screens/`).
+
+## Features
+
+- **Theme** - one-click dark/light swap of the MacTahoe theme, icons, dock and
+  wallpaper
+- **Setup** - checks and re-applies the whole mac look (panel glass, menu fixes,
+  Plank, Ulauncher)
+- **Cleaner** - safe cleanup of apt, journal, caches, Flatpak and brew with a
+  preview before anything is deleted
+- **Debloat** - preset-based removal of optional software, with full package
+  preview and a protected core desktop
+- **System Info** - OS, kernel, CPU, GPU, memory, disk, battery at a glance
+- **Drivers** - NVIDIA/AMD driver state, asus-wmi, fwupd updates, connected
+  devices
+
+## Build
+
+```bash
+cargo build --release
+```
+
+GUI dependencies (later phase): `sudo apt install libgtk-4-dev libadwaita-1-dev`
+
+## Usage
+
+```bash
+julep                          # GUI
+julep theme dark               # CLI - same features
+julep clean --dry-run
+julep debloat --preset office --dry-run
+julep info
+julep drivers
+```
+
+## Development
+
+- Git flow: `main` (releases), `develop` (integration), `feature/*`,
+  `release/*`, `hotfix/*`
+- Conventional Commits, SemVer tags (`v0.1.0`)
+- [`CHANGELOG.md`](CHANGELOG.md) follows Keep a Changelog
+- Specs: [`docs/SPEC.md`](docs/SPEC.md), architecture in
+  [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+
+## License
+
+TBD

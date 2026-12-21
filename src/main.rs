@@ -1,0 +1,69 @@
+use clap::{Parser, Subcommand, ValueEnum};
+
+/// Julep - a Mac-inspired desktop toolbox for Linux Mint.
+#[derive(Parser)]
+#[command(name = "julep", version, about, long_about = None)]
+struct Cli {
+    #[command(subcommand)]
+    command: Option<Command>,
+}
+
+#[derive(Subcommand)]
+enum Command {
+    /// Switch the mac theme between dark and light
+    Theme {
+        /// dark, light, or omit to toggle
+        mode: Option<ThemeMode>,
+    },
+    /// Re-apply the full MacTahoe look (themes, panel glass, dock, launcher)
+    Setup,
+    /// Clean the system (apt, journal, caches, flatpak, brew)
+    Clean {
+        /// Only show what would be removed
+        #[arg(long)]
+        dry_run: bool,
+    },
+    /// Remove optional software using a preset
+    Debloat {
+        /// office, media, or bare
+        #[arg(long)]
+        preset: Option<String>,
+        /// Only show what would be removed
+        #[arg(long)]
+        dry_run: bool,
+    },
+    /// Show system information
+    Info,
+    /// Show driver and update status
+    Drivers,
+}
+
+#[derive(Clone, Copy, ValueEnum)]
+enum ThemeMode {
+    Dark,
+    Light,
+}
+
+fn main() {
+    let cli = Cli::parse();
+    match cli.command {
+        None => {
+            // The GUI lands in the next phase; the CLI is always available.
+            println!("julep: GUI not built yet - run `julep --help` for CLI commands");
+        }
+        Some(Command::Theme { mode }) => match mode {
+            Some(ThemeMode::Dark) => println!("theme: dark (not implemented yet)"),
+            Some(ThemeMode::Light) => println!("theme: light (not implemented yet)"),
+            None => println!("theme: toggle (not implemented yet)"),
+        },
+        Some(Command::Setup) => println!("setup: (not implemented yet)"),
+        Some(Command::Clean { dry_run }) => {
+            println!("clean: dry_run={dry_run} (not implemented yet)")
+        }
+        Some(Command::Debloat { preset, dry_run }) => {
+            println!("debloat: preset={preset:?} dry_run={dry_run} (not implemented yet)")
+        }
+        Some(Command::Info) => println!("info: (not implemented yet)"),
+        Some(Command::Drivers) => println!("drivers: (not implemented yet)"),
+    }
+}

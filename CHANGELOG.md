@@ -1,0 +1,20 @@
+# Changelog
+
+All notable changes to this project are documented here, following
+[Keep a Changelog](https://keepachangelog.com/) and
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+### Added
+
+- UX design draft (FigCraft): 6 pages - Theme, Setup, Cleaner, Debloat,
+  System Info, Drivers - in dark and light variants (`design/`)
+- Rust project scaffold with clap CLI skeleton (`theme`, `setup`, `clean`,
+  `debloat`, `info`, `drivers`)
+- Specification documents: SPEC, ARCHITECTURE, UI-GUIDELINES, PRIVILEGES,
+  DEBLOAT-PRESETS, CLEANER
+
+### Changed
+
+- Project renamed from `j-mint-tool` to `Julep`
