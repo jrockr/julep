@@ -39,6 +39,8 @@ Stable requirement IDs for Julep. Status: **Done** (implemented and merged),
 | REQ-DOC-003 | The changelog follows Keep a Changelog | Done | `CHANGELOG.md` |
 | REQ-GIT-001 | Git flow: `main`, `develop`, `feature/*`, `release/*`, `hotfix/*` | Verified | `README.md` |
 | REQ-GIT-002 | Every released phase is tagged `vX.Y.Z` (annotated) | Verified | `git tag` |
+| REQ-CMP-001 | Missing environment features are shown in a Compatibility group with reasons | Done | `src/backend/compat.rs` |
+| REQ-CMP-002 | Controls whose feature is unsupported are greyed out | Done | `docs/features/compatibility.md` |
 | REQ-DSN-001 | All design artifacts live in `design/` (FigCraft file, renders, screens) | Done | `design/` |
 
 ## ID rules

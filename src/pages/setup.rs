@@ -5,6 +5,7 @@ use adw::{ActionRow, PreferencesGroup, PreferencesPage};
 use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::setup::{self, Status};
+use crate::backend::compat;
 use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
@@ -15,6 +16,22 @@ pub fn build() -> PreferencesPage {
         .description("The MacTahoe look on this machine")
         .build();
     page.add(&components);
+
+    let compatibility = PreferencesGroup::builder()
+        .title("Compatibility")
+        .description("Features grey out when their environment is missing")
+        .build();
+    for check in compat::checks() {
+        let row = ActionRow::builder()
+            .title(check.feature)
+            .subtitle(glib::markup_escape_text(&check.detail))
+            .build();
+        let badge = Label::new(Some(if check.ok { "supported" } else { "limited" }));
+        badge.add_css_class(if check.ok { "success" } else { "warning" });
+        row.add_suffix(&badge);
+        compatibility.add(&row);
+    }
+    page.add(&compatibility);
 
     let rows: Rc<Vec<(ActionRow, Label)>> = Rc::new(
         setup::check_all()

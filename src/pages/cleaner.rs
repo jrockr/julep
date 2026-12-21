@@ -8,6 +8,7 @@ use adw::{ActionRow, AlertDialog, PreferencesGroup, PreferencesPage};
 use gtk::{glib, Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView};
 
 use crate::backend::cleaner::{self, TargetId};
+use crate::backend::compat;
 
 enum Msg {
     Line(String),
@@ -71,6 +72,11 @@ pub fn build() -> PreferencesPage {
                 let check = CheckButton::new();
                 check.set_active(result.size_bytes > 0);
                 check.set_valign(gtk::Align::Center);
+                if !compat::target_available(result.id) {
+                    check.set_sensitive(false);
+                    check.set_active(false);
+                    row.set_sensitive(false);
+                }
                 row.add_prefix(&check);
                 let size = Label::new(Some(&cleaner::human_size(result.size_bytes)));
                 size.add_css_class("dim-label");

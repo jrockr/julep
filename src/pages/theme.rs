@@ -3,6 +3,7 @@ use adw::{ActionRow, ComboRow, PreferencesGroup, PreferencesPage, SwitchRow};
 use gtk::{Button, Label, StringList};
 
 use crate::backend::dconf::{self, ApplyOptions};
+use crate::backend::compat;
 use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
@@ -53,6 +54,19 @@ pub fn build() -> PreferencesPage {
     action.add(&apply);
     action.add(&status);
     page.add(&action);
+
+    // Compatibility: grey out what this machine cannot do
+    if variants.is_empty() {
+        combo.set_sensitive(false);
+        apply.set_sensitive(false);
+        status.set_text("MacTahoe theme not installed");
+    }
+    if !compat::plank_available() {
+        dock.set_sensitive(false);
+    }
+    if !compat::mactahoe_icons_available() {
+        icons.set_sensitive(false);
+    }
 
     apply.connect_clicked({
         let variants = variants.clone();
