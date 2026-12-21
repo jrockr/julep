@@ -6,9 +6,12 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-21
+
 ### Added
 
 - Requirements register with stable requirement IDs (`docs/REQUIREMENTS.md`)
+- Dark-mode panel glass in the MacTahoe tweaks
 
 ## [0.3.0] - 2026-12-21
 
