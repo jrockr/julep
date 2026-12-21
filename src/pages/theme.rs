@@ -2,8 +2,8 @@ use adw::prelude::*;
 use adw::{ActionRow, ComboRow, PreferencesGroup, PreferencesPage, SwitchRow};
 use gtk::{Button, Label, StringList};
 
-use crate::backend::dconf::{self, ApplyOptions};
 use crate::backend::compat;
+use crate::backend::dconf::{self, ApplyOptions};
 use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
@@ -36,9 +36,15 @@ pub fn build() -> PreferencesPage {
 
     // --- Sync switches
     let sync = PreferencesGroup::builder().title("Sync").build();
-    let icons = SwitchRow::builder().title("Sync icons").active(true).build();
+    let icons = SwitchRow::builder()
+        .title("Sync icons")
+        .active(true)
+        .build();
     let dock = SwitchRow::builder().title("Sync dock").active(true).build();
-    let wallpaper = SwitchRow::builder().title("Sync wallpaper").active(true).build();
+    let wallpaper = SwitchRow::builder()
+        .title("Sync wallpaper")
+        .active(true)
+        .build();
     sync.add(&icons);
     sync.add(&dock);
     sync.add(&wallpaper);

@@ -62,11 +62,17 @@ pub fn collect() -> Vec<InfoEntry> {
     }
 
     if let Some(disk) = disk_space() {
-        entries.push(InfoEntry { label: "Disk", value: disk });
+        entries.push(InfoEntry {
+            label: "Disk",
+            value: disk,
+        });
     }
 
     if let Some(battery) = battery() {
-        entries.push(InfoEntry { label: "Battery", value: battery });
+        entries.push(InfoEntry {
+            label: "Battery",
+            value: battery,
+        });
     }
 
     let uptime = fs::read_to_string("/proc/uptime")
@@ -74,7 +80,10 @@ pub fn collect() -> Vec<InfoEntry> {
         .and_then(|text| text.split_whitespace().next()?.parse::<f64>().ok())
         .map(|seconds| format_uptime(seconds as u64))
         .unwrap_or_default();
-    entries.push(InfoEntry { label: "Uptime", value: uptime });
+    entries.push(InfoEntry {
+        label: "Uptime",
+        value: uptime,
+    });
 
     entries
 }
@@ -87,8 +96,10 @@ pub fn os_pretty_name(text: &str) -> Option<String> {
 
 pub fn cpu_model(text: &str) -> Option<String> {
     text.lines().find_map(|line| {
-        line.strip_prefix("model name")
-            .map(|rest| rest.trim_start_matches(|c: char| c == ':' || c.is_whitespace()).to_string())
+        line.strip_prefix("model name").map(|rest| {
+            rest.trim_start_matches(|c: char| c == ':' || c.is_whitespace())
+                .to_string()
+        })
     })
 }
 
@@ -146,7 +157,11 @@ fn disk_space() -> Option<String> {
 fn battery() -> Option<String> {
     let capacity = fs::read_to_string("/sys/class/power_supply/BAT0/capacity").ok()?;
     let status = fs::read_to_string("/sys/class/power_supply/BAT0/status").unwrap_or_default();
-    Some(format!("{}% ({})", capacity.trim(), status.trim().to_lowercase()))
+    Some(format!(
+        "{}% ({})",
+        capacity.trim(),
+        status.trim().to_lowercase()
+    ))
 }
 
 #[cfg(test)]
@@ -156,7 +171,10 @@ mod tests {
     #[test]
     fn parses_os_release() {
         let text = "NAME=\"Linux Mint\"\nPRETTY_NAME=\"Linux Mint 27 (Adrien)\"\nID=linuxmint\n";
-        assert_eq!(os_pretty_name(text).as_deref(), Some("Linux Mint 27 (Adrien)"));
+        assert_eq!(
+            os_pretty_name(text).as_deref(),
+            Some("Linux Mint 27 (Adrien)")
+        );
     }
 
     #[test]
@@ -171,7 +189,10 @@ mod tests {
     #[test]
     fn parses_meminfo() {
         let text = "MemTotal:       16000000 kB\nMemFree:         1000000 kB\nMemAvailable:   12000000 kB\n";
-        assert_eq!(meminfo_total_available(text), Some((16_000_000, 12_000_000)));
+        assert_eq!(
+            meminfo_total_available(text),
+            Some((16_000_000, 12_000_000))
+        );
     }
 
     #[test]
