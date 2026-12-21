@@ -32,6 +32,9 @@ Stable requirement IDs for Julep. Status: **Done** (implemented and merged),
 | REQ-SEC-001 | Privileged commands are argv arrays - never shell strings | Verified | `src/backend/pkexec.rs` |
 | REQ-SEC-002 | The hidden `__run` helper refuses to run as non-root | Verified | `src/main.rs` |
 | REQ-SEC-003 | A polkit action (`org.julep.Toolbox.run`) is bound to `/usr/bin/julep` | Done | `data/polkit/` |
+| REQ-SEC-004 | CI scans dependencies for vulnerabilities (cargo-audit, Snyk when a token is set) | Done | `.github/workflows/ci.yml` |
+| REQ-SEC-005 | CI enforces a dependency policy: advisories, licenses, sources (cargo-deny) | Done | `deny.toml` |
+| REQ-SEC-006 | Dependabot keeps Cargo and GitHub Actions dependencies current | Done | `.github/dependabot.yml` |
 | REQ-QUA-001 | Every backend parser or pure function has a unit test | Verified | `cargo test` (25 tests) |
 | REQ-QUA-002 | `cargo test` passes before a phase is merged | Verified | `docs/ARCHITECTURE.md` |
 | REQ-PKG-001 | A `.deb` ships binary, desktop entry, icons and polkit policy | Verified | `packaging/build-deb.sh` |

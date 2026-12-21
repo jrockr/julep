@@ -8,7 +8,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Install GTK dev packages
         run: |
@@ -31,3 +31,40 @@ jobs:
 
       - name: Build .deb
         run: bash packaging/build-deb.sh
+
+  security:
+    runs-on: ubuntu-latest
+    env:
+      SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install cargo-audit
+        uses: taiki-e/install-action@cargo-audit
+
+      - name: RustSec audit
+        run: cargo audit
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install cargo-deny
+        uses: taiki-e/install-action@cargo-deny
+
+      - name: Dependency policy (advisories, licenses, sources)
+        run: cargo deny check advisories licenses sources
+
+      - name: Snyk (when SNYK_TOKEN is configured)
+        if: ${{ env.SNYK_TOKEN != '' }}
+        run: |
+          sudo npm install -g snyk
+          snyk test --all-projects
+
+  lint-workflows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: actionlint
+        run: |
+          bash <(curl -fsSL https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash)
+          ./actionlint
