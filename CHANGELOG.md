@@ -6,6 +6,8 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-21
+
 ### Added
 
 - Packaging: `.deb` build script (`packaging/build-deb.sh`), desktop entry, hicolor app icon and polkit policy
