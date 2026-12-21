@@ -6,6 +6,12 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-21
+
+### Added
+
+- Compatibility checks: unsupported environment features are reported in the Setup page and their controls are greyed out (theme apply, dock/icon sync, brew cleanup, debloat presets with protected-package conflicts, firmware check)
+
 ## [0.3.1] - 2026-12-21
 
 ### Added
