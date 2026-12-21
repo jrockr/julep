@@ -6,6 +6,10 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.1.0] - 2026-12-21
+
+First v1 release - all six tool pages and their CLI commands (full list in 0.1.0-alpha.1 … 0.1.0-alpha.5).
+
 ## [0.1.0-alpha.5] - 2026-12-21
 
 ### Added
