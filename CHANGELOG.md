@@ -6,6 +6,8 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.1.0-alpha.5] - 2026-12-21
+
 ### Added
 
 - Drivers page and `julep drivers [--check]` CLI: NVIDIA driver version, amd_pstate, asus-wmi, keyboard backlight, fwupd firmware check via pkexec, connected AULA keyboard
