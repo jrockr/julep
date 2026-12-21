@@ -31,3 +31,30 @@ jobs:
 
       - name: Build .deb
         run: bash packaging/build-deb.sh
+
+  security:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: RustSec audit (cargo-audit)
+        uses: rustsec/audit-check@v2.0.0
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install cargo-deny
+        uses: taiki-e/install-action@cargo-deny
+
+      - name: Dependency policy (advisories, licenses, sources)
+        run: cargo deny check advisories licenses sources
+
+      - name: Snyk (when SNYK_TOKEN is configured)
+        if: ${{ secrets.SNYK_TOKEN != '' }}
+        run: |
+          sudo npm install -g snyk
+          snyk test --all-projects
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
