@@ -6,6 +6,10 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Added
+
+- Requirements register with stable requirement IDs (`docs/REQUIREMENTS.md`)
+
 ## [0.3.0] - 2026-12-21
 
 ### Added

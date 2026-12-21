@@ -49,7 +49,9 @@ julep drivers
   `[x.y.z]` section, bump `Cargo.toml`, commit `chore(release): vX.Y.Z`, add
   an annotated tag `vX.Y.Z`
 - Specs: [`docs/SPEC.md`](docs/SPEC.md), architecture in
-  [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+  [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md), requirement IDs in
+  [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md), feature docs in
+  [`docs/features/`](docs/features/)
 
 ## License
 
