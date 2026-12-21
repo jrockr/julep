@@ -6,6 +6,10 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+### Added
+
+- Security assurance in CI: cargo-audit (RustSec), cargo-deny policy (advisories, licenses, sources), Snyk (token-gated), Dependabot, and a README security section
+
 ## [1.0.2] - 2026-12-21
 
 ### Changed

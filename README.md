@@ -53,6 +53,20 @@ julep drivers
   [`docs/REQUIREMENTS.md`](docs/REQUIREMENTS.md), feature docs in
   [`docs/features/`](docs/features/)
 
+## Security
+
+- MIT licensed, source published - every line is auditable
+- No network access at runtime: Julep only runs local system commands
+- Root actions require polkit authentication and run as
+  `julep __run <argv>` (argv arrays, never shell strings)
+- CI checks dependencies with **cargo-audit** (RustSec advisories),
+  **cargo-deny** (advisories, licenses, sources) and **Snyk** when a
+  `SNYK_TOKEN` secret is configured
+- **Dependabot** keeps Cargo dependencies and GitHub Actions current
+- The `.deb` is built from tagged source with `packaging/build-deb.sh`
+- Homebrew binaries used at runtime are optional and only invoked by name
+  (`pkexec`, `apt-get`, `journalctl`, `fwupdmgr`, `plank`)
+
 ## License
 
 MIT - see [`LICENSE`](LICENSE).
