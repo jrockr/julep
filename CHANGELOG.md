@@ -10,6 +10,10 @@ All notable changes to this project are documented here, following
 
 ### Added
 
+- Cleaner page and `julep clean` CLI: scan of APT cache, autoremovable
+  packages, journal, user cache (7+ days), thumbnails and Homebrew cache with
+  sizes, confirmation before removal, root actions via pkexec, threaded run
+  with a streamed log
 - Setup page and `julep setup` CLI: component status checks and one-click
   re-apply of theme, window buttons, panel, CSS glass/contrast tweaks, menu
   Apple icon and Ulauncher autostart (fix assets embedded from `assets/`)
