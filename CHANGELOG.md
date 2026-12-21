@@ -6,6 +6,18 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-21
+
+First stable release - all v1 acceptance criteria met (see 0.1.0 … 0.5.0 for the full history).
+
+### Added
+
+- Complete GTK4 GUI with six tool pages and a CLI mirroring every feature
+- MacTahoe theme management, setup re-apply, cleaner, debloat, system info, drivers
+- Compatibility checks, confirmations before every action, desktop notifications
+- `.deb` packaging with polkit action, desktop entry and app icon
+
+
 ## [0.5.0] - 2026-12-21
 
 ### Added
