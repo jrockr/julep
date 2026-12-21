@@ -187,7 +187,11 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
                         backend::cleaner::human_size(scan.total_size())
                     );
                     for (package, size) in &scan.packages {
-                        println!("  {:<34} {:>10}", package, backend::cleaner::human_size(*size));
+                        println!(
+                            "  {:<34} {:>10}",
+                            package,
+                            backend::cleaner::human_size(*size)
+                        );
                     }
                     if !scan.conflicts.is_empty() {
                         eprintln!(

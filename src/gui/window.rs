@@ -1,8 +1,8 @@
 use adw::prelude::*;
 use adw::{AboutDialog, ApplicationWindow, HeaderBar, ToolbarView};
 use gtk::{
-    gio, Box, Image, Label, ListBox, ListBoxRow, MenuButton, Orientation, SelectionMode, Separator,
-    Stack,
+    Box, Image, Label, ListBox, ListBoxRow, MenuButton, Orientation, SelectionMode, Separator,
+    Stack, gio,
 };
 
 use crate::pages;
@@ -54,12 +54,28 @@ pub fn new_window(app: &adw::Application) -> ApplicationWindow {
     sidebar.add_css_class("navigation-sidebar");
 
     let entries: [(&str, &str, adw::PreferencesPage); 6] = [
-        ("Theme", "preferences-desktop-theme-symbolic", pages::theme::build()),
-        ("Setup", "applications-system-symbolic", pages::setup::build()),
+        (
+            "Theme",
+            "preferences-desktop-theme-symbolic",
+            pages::theme::build(),
+        ),
+        (
+            "Setup",
+            "applications-system-symbolic",
+            pages::setup::build(),
+        ),
         ("Cleaner", "user-trash-symbolic", pages::cleaner::build()),
         ("Debloat", "edit-delete-symbolic", pages::debloat::build()),
-        ("System Info", "dialog-information-symbolic", pages::info::build()),
-        ("Drivers", "applications-engineering-symbolic", pages::drivers::build()),
+        (
+            "System Info",
+            "dialog-information-symbolic",
+            pages::info::build(),
+        ),
+        (
+            "Drivers",
+            "applications-engineering-symbolic",
+            pages::drivers::build(),
+        ),
     ];
 
     for (i, (name, icon, page)) in entries.iter().enumerate() {

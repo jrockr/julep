@@ -3,11 +3,11 @@ use std::rc::Rc;
 use std::sync::mpsc;
 use std::time::Duration;
 
-use adw::prelude::*;
-use adw::{ActionRow, AlertDialog, ExpanderRow, PreferencesGroup, PreferencesPage};
-use gtk::{glib, Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView};
 use crate::backend::cleaner::human_size;
 use crate::backend::debloat;
+use adw::prelude::*;
+use adw::{ActionRow, AlertDialog, ExpanderRow, PreferencesGroup, PreferencesPage};
+use gtk::{Box, Button, CheckButton, Label, Orientation, ScrolledWindow, TextView, glib};
 
 pub fn build() -> PreferencesPage {
     let page = PreferencesPage::new();
@@ -114,7 +114,12 @@ pub fn build() -> PreferencesPage {
             if packages.is_empty() {
                 return;
             }
-            let preview = packages.iter().take(12).cloned().collect::<Vec<_>>().join(", ");
+            let preview = packages
+                .iter()
+                .take(12)
+                .cloned()
+                .collect::<Vec<_>>()
+                .join(", ");
             let more = if packages.len() > 12 { ", …" } else { "" };
             let dialog = AlertDialog::builder()
                 .heading(format!("Remove {} package(s)?", packages.len()))

@@ -58,9 +58,12 @@ pub fn target_available(id: TargetId) -> bool {
 }
 
 pub fn parse_cinnamon_version(text: &str) -> Option<(u32, u32)> {
-    let version = text
-        .split_whitespace()
-        .find(|part| part.chars().next().map(|c| c.is_ascii_digit()).unwrap_or(false))?;
+    let version = text.split_whitespace().find(|part| {
+        part.chars()
+            .next()
+            .map(|c| c.is_ascii_digit())
+            .unwrap_or(false)
+    })?;
     let mut parts = version.split('.');
     let major = parts.next()?.parse().ok()?;
     let minor = parts.next().unwrap_or("0").parse().ok()?;
@@ -69,7 +72,9 @@ pub fn parse_cinnamon_version(text: &str) -> Option<(u32, u32)> {
 
 /// The appmenu CSS and panel tweaks need Cinnamon 6 or newer.
 pub fn cinnamon_version_ok(text: &str) -> bool {
-    parse_cinnamon_version(text).map(|(major, _)| major >= 6).unwrap_or(false)
+    parse_cinnamon_version(text)
+        .map(|(major, _)| major >= 6)
+        .unwrap_or(false)
 }
 
 fn cinnamon_version() -> String {

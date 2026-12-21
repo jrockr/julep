@@ -2,10 +2,10 @@ use std::rc::Rc;
 
 use adw::prelude::*;
 use adw::{ActionRow, PreferencesGroup, PreferencesPage};
-use gtk::{glib, Box, Button, Label, Orientation, ScrolledWindow, TextView};
+use gtk::{Box, Button, Label, Orientation, ScrolledWindow, TextView, glib};
 
-use crate::backend::setup::{self, Status};
 use crate::backend::compat;
+use crate::backend::setup::{self, Status};
 use crate::pages::confirm;
 
 pub fn build() -> PreferencesPage {
