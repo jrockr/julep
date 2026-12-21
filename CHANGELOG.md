@@ -6,7 +6,7 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
-## [0.1.0-alpha.1] - 2026-12-21
+## [0.1.0-alpha.2] - 2026-12-21
 
 ### Added
 
@@ -17,6 +17,18 @@ All notable changes to this project are documented here, following
 - Setup page and `julep setup` CLI: component status checks and one-click
   re-apply of theme, window buttons, panel, CSS glass/contrast tweaks, menu
   Apple icon and Ulauncher autostart (fix assets embedded from `assets/`)
+
+### Fixed
+
+- Menu icon JSON patch wrote doubled quotes around the icon name (caught by
+  unit tests)
+- `.cargo/config.toml` pins the system pkg-config path so plain `cargo build`
+  works next to Homebrew's pkg-config
+
+## [0.1.0-alpha.1] - 2026-12-21
+
+### Added
+
 - Theme page and `julep theme` CLI: dark/light swap of theme, icons, dock
   and wallpaper via dconf, with a Plank restart (shared backend in
   `src/backend/dconf.rs`)
