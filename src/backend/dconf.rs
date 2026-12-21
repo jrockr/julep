@@ -79,11 +79,39 @@ fn plank_settings() -> Option<gio::Settings> {
     ))
 }
 
-fn set(schema: &str, key: &str, value: &str) -> Result<(), String> {
+pub fn set_string(schema: &str, key: &str, value: &str) -> Result<(), String> {
     let settings = settings(schema).ok_or_else(|| format!("schema {schema} not found"))?;
     settings
         .set_string(key, value)
         .map_err(|err| format!("{schema} {key}: {err}"))
+}
+
+pub fn get_string(schema: &str, key: &str) -> Option<String> {
+    settings(schema).map(|s| s.string(key).to_string())
+}
+
+pub fn set_strv(schema: &str, key: &str, values: &[&str]) -> Result<(), String> {
+    let settings = settings(schema).ok_or_else(|| format!("schema {schema} not found"))?;
+    settings
+        .set_strv(key, values)
+        .map_err(|err| format!("{schema} {key}: {err}"))
+}
+
+pub fn get_strv(schema: &str, key: &str) -> Vec<String> {
+    settings(schema)
+        .map(|s| s.strv(key).into_iter().map(|v| v.to_string()).collect())
+        .unwrap_or_default()
+}
+
+pub fn plank_theme() -> Option<String> {
+    plank_settings().map(|s| s.string("theme").to_string())
+}
+
+pub fn set_plank_theme(theme: &str) -> Result<(), String> {
+    plank_settings()
+        .ok_or_else(|| "plank schema not found".to_string())?
+        .set_string("theme", theme)
+        .map_err(|err| format!("plank theme: {err}"))
 }
 
 pub fn current_mode() -> Mode {
@@ -94,21 +122,17 @@ pub fn current_mode() -> Mode {
 }
 
 pub fn apply(mode: Mode, opts: &ApplyOptions) -> Result<(), String> {
-    set("org.cinnamon.theme", "name", &mode.theme())?;
-    set("org.cinnamon.desktop.interface", "gtk-theme", &mode.theme())?;
-    set("org.cinnamon.desktop.wm.preferences", "theme", &mode.theme())?;
-    set("org.gnome.desktop.interface", "gtk-theme", &mode.theme())?;
+    set_string("org.cinnamon.theme", "name", &mode.theme())?;
+    set_string("org.cinnamon.desktop.interface", "gtk-theme", &mode.theme())?;
+    set_string("org.cinnamon.desktop.wm.preferences", "theme", &mode.theme())?;
+    set_string("org.gnome.desktop.interface", "gtk-theme", &mode.theme())?;
 
     if opts.icons {
-        set("org.cinnamon.desktop.interface", "icon-theme", &mode.icons())?;
-        set("org.gnome.desktop.interface", "icon-theme", &mode.icons())?;
+        set_string("org.cinnamon.desktop.interface", "icon-theme", &mode.icons())?;
+        set_string("org.gnome.desktop.interface", "icon-theme", &mode.icons())?;
     }
 
-    if let Some(plank) = plank_settings() {
-        plank
-            .set_string("theme", mode.dock_theme())
-            .map_err(|err| format!("plank theme: {err}"))?;
-    }
+    set_plank_theme(mode.dock_theme())?;
     if opts.dock {
         restart_plank();
     }
@@ -116,7 +140,7 @@ pub fn apply(mode: Mode, opts: &ApplyOptions) -> Result<(), String> {
     if opts.wallpaper
         && let Some(uri) = wallpaper_uri(mode)
     {
-        set("org.cinnamon.desktop.background", "picture-uri", &uri)?;
+        set_string("org.cinnamon.desktop.background", "picture-uri", &uri)?;
     }
 
     Ok(())

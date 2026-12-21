@@ -76,7 +76,9 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
             }
         }
         Command::Setup => {
-            println!("setup: (not implemented yet)");
+            for line in backend::setup::apply_all() {
+                println!("{line}");
+            }
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Clean { dry_run } => {

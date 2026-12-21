@@ -1,0 +1,13 @@
+/* ==== julep tweaks ==== */
+/* Re-applied by Julep's Setup page. Keep this marker comment. */
+.grouped-window-list-item-box.grouped-window-list-item-box .progress {
+  background-gradient-direction: none;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+.appmenu-sidebar.appmenu-sidebar {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 16px 0 0 16px;
+}
+#menu-search-entry {
+  border-radius: 10px;
+}
