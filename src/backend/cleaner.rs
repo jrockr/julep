@@ -84,10 +84,10 @@ fn autoremove_packages() -> Vec<String> {
     let Ok(output) = Command::new("apt-get").args(["-s", "autoremove"]).output() else {
         return Vec::new();
     };
-    parse_autoremove(&String::from_utf8_lossy(&output.stdout))
+    parse_removal_list(&String::from_utf8_lossy(&output.stdout))
 }
 
-fn parse_autoremove(simulation: &str) -> Vec<String> {
+pub(crate) fn parse_removal_list(simulation: &str) -> Vec<String> {
     let mut packages = Vec::new();
     let mut in_list = false;
     for line in simulation.lines() {
@@ -396,14 +396,14 @@ mod tests {
     fn parses_apt_simulation() {
         let simulation = "Reading package lists...\nThe following packages will be REMOVED:\n  libreoffice-core thunderbird\n0 upgraded, 0 newly installed, 2 to remove\n";
         assert_eq!(
-            parse_autoremove(simulation),
+            parse_removal_list(simulation),
             vec!["libreoffice-core", "thunderbird"]
         );
     }
 
     #[test]
     fn parses_nothing_when_apt_is_quiet() {
-        assert!(parse_autoremove("0 upgraded, 0 newly installed, 0 to remove\n").is_empty());
+        assert!(parse_removal_list("0 upgraded, 0 newly installed, 0 to remove\n").is_empty());
     }
 
     #[test]

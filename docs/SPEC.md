@@ -47,7 +47,7 @@ julep drivers
 - [x] Theme page changes dark/light, icons, dock and wallpaper via dconf, and restart Plank
 - [x] Setup page reports each component and re-applies the CSS fixes
 - [x] Cleaner never deletes without a preview, and logs every action
-- [ ] Debloat shows every package before removal and protects the core desktop
+- [x] Debloat shows every package before removal and protects the core desktop
 - [ ] Info and Drivers pages show live data
 - [ ] CLI mirrors every GUI feature
 - [ ] Every root action goes through pkexec with an explicit argv (no shell strings)
