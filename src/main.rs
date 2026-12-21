@@ -1,5 +1,6 @@
 use clap::{Parser, Subcommand, ValueEnum};
 
+mod backend;
 mod gui;
 mod pages;
 
@@ -51,28 +52,48 @@ fn main() -> gtk::glib::ExitCode {
     let cli = Cli::parse();
     match cli.command {
         None => gui::run(),
-        Some(command) => {
-            handle_cli(command);
-            gtk::glib::ExitCode::SUCCESS
-        }
+        Some(command) => handle_cli(command),
     }
 }
 
-fn handle_cli(command: Command) {
+fn handle_cli(command: Command) -> gtk::glib::ExitCode {
     match command {
-        Command::Theme { mode } => match mode {
-            Some(ThemeMode::Dark) => println!("theme: dark (not implemented yet)"),
-            Some(ThemeMode::Light) => println!("theme: light (not implemented yet)"),
-            None => println!("theme: toggle (not implemented yet)"),
-        },
-        Command::Setup => println!("setup: (not implemented yet)"),
+        Command::Theme { mode } => {
+            let mode = match mode {
+                Some(ThemeMode::Dark) => backend::dconf::Mode::Dark,
+                Some(ThemeMode::Light) => backend::dconf::Mode::Light,
+                None => backend::dconf::current_mode().other(),
+            };
+            match backend::dconf::apply(mode, &backend::dconf::ApplyOptions::default()) {
+                Ok(()) => {
+                    println!("theme: {}", mode.theme());
+                    gtk::glib::ExitCode::SUCCESS
+                }
+                Err(err) => {
+                    eprintln!("theme: {err}");
+                    gtk::glib::ExitCode::FAILURE
+                }
+            }
+        }
+        Command::Setup => {
+            println!("setup: (not implemented yet)");
+            gtk::glib::ExitCode::SUCCESS
+        }
         Command::Clean { dry_run } => {
-            println!("clean: dry_run={dry_run} (not implemented yet)")
+            println!("clean: dry_run={dry_run} (not implemented yet)");
+            gtk::glib::ExitCode::SUCCESS
         }
         Command::Debloat { preset, dry_run } => {
-            println!("debloat: preset={preset:?} dry_run={dry_run} (not implemented yet)")
+            println!("debloat: preset={preset:?} dry_run={dry_run} (not implemented yet)");
+            gtk::glib::ExitCode::SUCCESS
         }
-        Command::Info => println!("info: (not implemented yet)"),
-        Command::Drivers => println!("drivers: (not implemented yet)"),
+        Command::Info => {
+            println!("info: (not implemented yet)");
+            gtk::glib::ExitCode::SUCCESS
+        }
+        Command::Drivers => {
+            println!("drivers: (not implemented yet)");
+            gtk::glib::ExitCode::SUCCESS
+        }
     }
 }

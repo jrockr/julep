@@ -1,0 +1,138 @@
+use gtk::gio;
+use gtk::gio::prelude::*;
+use gtk::glib;
+
+const PLANK_DOCK_SCHEMA: &str = "net.launchpad.plank.dock.settings";
+const PLANK_DOCK_PATH: &str = "/net/launchpad/plank/docks/dock1/";
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Mode {
+    Dark,
+    Light,
+}
+
+impl Mode {
+    pub fn name(self) -> &'static str {
+        match self {
+            Mode::Dark => "Dark",
+            Mode::Light => "Light",
+        }
+    }
+
+    pub fn theme(self) -> String {
+        format!("MacTahoe-{}", self.name())
+    }
+
+    pub fn icons(self) -> String {
+        format!("MacTahoe-{}", self.name().to_lowercase())
+    }
+
+    pub fn dock_theme(self) -> &'static str {
+        match self {
+            Mode::Dark => "MacTahoe",
+            Mode::Light => "MacTahoe-Light",
+        }
+    }
+
+    pub fn wallpaper(self) -> &'static str {
+        match self {
+            Mode::Dark => "MacTahoe-night.jpeg",
+            Mode::Light => "MacTahoe-day.jpeg",
+        }
+    }
+
+    pub fn other(self) -> Mode {
+        match self {
+            Mode::Dark => Mode::Light,
+            Mode::Light => Mode::Dark,
+        }
+    }
+}
+
+/// What to switch alongside the theme.
+#[derive(Clone, Copy)]
+pub struct ApplyOptions {
+    pub icons: bool,
+    pub dock: bool,
+    pub wallpaper: bool,
+}
+
+impl Default for ApplyOptions {
+    fn default() -> Self {
+        Self { icons: true, dock: true, wallpaper: true }
+    }
+}
+
+fn settings(schema: &str) -> Option<gio::Settings> {
+    let source = gio::SettingsSchemaSource::default()?;
+    let schema = source.lookup(schema, true)?;
+    Some(gio::Settings::new_full(&schema, None::<&gio::SettingsBackend>, None))
+}
+
+fn plank_settings() -> Option<gio::Settings> {
+    let source = gio::SettingsSchemaSource::default()?;
+    let schema = source.lookup(PLANK_DOCK_SCHEMA, true)?;
+    Some(gio::Settings::new_full(
+        &schema,
+        None::<&gio::SettingsBackend>,
+        Some(PLANK_DOCK_PATH),
+    ))
+}
+
+fn set(schema: &str, key: &str, value: &str) -> Result<(), String> {
+    let settings = settings(schema).ok_or_else(|| format!("schema {schema} not found"))?;
+    settings
+        .set_string(key, value)
+        .map_err(|err| format!("{schema} {key}: {err}"))
+}
+
+pub fn current_mode() -> Mode {
+    let name = settings("org.cinnamon.theme")
+        .map(|s| s.string("name").to_string())
+        .unwrap_or_default();
+    if name.contains("Light") { Mode::Light } else { Mode::Dark }
+}
+
+pub fn apply(mode: Mode, opts: &ApplyOptions) -> Result<(), String> {
+    set("org.cinnamon.theme", "name", &mode.theme())?;
+    set("org.cinnamon.desktop.interface", "gtk-theme", &mode.theme())?;
+    set("org.cinnamon.desktop.wm.preferences", "theme", &mode.theme())?;
+    set("org.gnome.desktop.interface", "gtk-theme", &mode.theme())?;
+
+    if opts.icons {
+        set("org.cinnamon.desktop.interface", "icon-theme", &mode.icons())?;
+        set("org.gnome.desktop.interface", "icon-theme", &mode.icons())?;
+    }
+
+    if let Some(plank) = plank_settings() {
+        plank
+            .set_string("theme", mode.dock_theme())
+            .map_err(|err| format!("plank theme: {err}"))?;
+    }
+    if opts.dock {
+        restart_plank();
+    }
+
+    if opts.wallpaper
+        && let Some(uri) = wallpaper_uri(mode)
+    {
+        set("org.cinnamon.desktop.background", "picture-uri", &uri)?;
+    }
+
+    Ok(())
+}
+
+fn wallpaper_uri(mode: Mode) -> Option<String> {
+    let path = glib::home_dir()
+        .join(".local/share/backgrounds")
+        .join(mode.wallpaper());
+    path.exists().then(|| format!("file://{}", path.display()))
+}
+
+fn restart_plank() {
+    let _ = std::process::Command::new("pkill")
+        .args(["-x", "plank"])
+        .status();
+    std::thread::sleep(std::time::Duration::from_millis(800));
+    let _ = std::process::Command::new("plank").spawn();
+}
