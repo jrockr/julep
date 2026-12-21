@@ -6,6 +6,20 @@ All notable changes to this project are documented here, following
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-21
+
+### Added
+
+- Theme dropdown listing the installed MacTahoe variants
+- Desktop notification with recovered disk space when an optimization completes
+- Confirmation before every action: GUI dialogs for Apply/Refresh/Clean/Remove/Check, `--yes` prompts in the CLI
+- `julep setup --check` status output
+- Per-feature documentation in `docs/features/`
+
+### Fixed
+
+- Setup Check updates every component badge in place; Refresh re-applies and then re-checks
+
 ## [0.2.0] - 2026-12-21
 
 ### Added
