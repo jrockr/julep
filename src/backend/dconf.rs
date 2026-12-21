@@ -160,3 +160,29 @@ fn restart_plank() {
     std::thread::sleep(std::time::Duration::from_millis(800));
     let _ = std::process::Command::new("plank").spawn();
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn mode_maps_to_theme_family() {
+        assert_eq!(Mode::Dark.theme(), "MacTahoe-Dark");
+        assert_eq!(Mode::Light.theme(), "MacTahoe-Light");
+        assert_eq!(Mode::Dark.icons(), "MacTahoe-dark");
+        assert_eq!(Mode::Light.icons(), "MacTahoe-light");
+        assert_eq!(Mode::Dark.dock_theme(), "MacTahoe");
+        assert_eq!(Mode::Light.dock_theme(), "MacTahoe-Light");
+    }
+
+    #[test]
+    fn mode_toggles_between_the_two() {
+        assert_eq!(Mode::Dark.other(), Mode::Light);
+        assert_eq!(Mode::Light.other(), Mode::Dark);
+    }
+
+    #[test]
+    fn each_mode_has_its_own_wallpaper() {
+        assert_ne!(Mode::Dark.wallpaper(), Mode::Light.wallpaper());
+    }
+}

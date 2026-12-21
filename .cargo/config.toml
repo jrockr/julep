@@ -1,0 +1,3 @@
+[env]
+# brew's pkg-config does not search the system GTK paths
+PKG_CONFIG_PATH = { value = "/usr/lib/x86_64-linux-gnu/pkgconfig:/usr/share/pkgconfig", force = false }
