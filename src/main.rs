@@ -168,7 +168,9 @@ fn handle_cli(command: Command) -> gtk::glib::ExitCode {
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Info => {
-            println!("info: (not implemented yet)");
+            for entry in backend::system::collect() {
+                println!("{:<8} {}", format!("{}:", entry.label), entry.value);
+            }
             gtk::glib::ExitCode::SUCCESS
         }
         Command::Drivers => {
