@@ -34,6 +34,8 @@ jobs:
 
   security:
     runs-on: ubuntu-latest
+    env:
+      SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
@@ -52,9 +54,7 @@ jobs:
         run: cargo deny check advisories licenses sources
 
       - name: Snyk (when SNYK_TOKEN is configured)
-        if: ${{ secrets.SNYK_TOKEN != '' }}
+        if: ${{ env.SNYK_TOKEN != '' }}
         run: |
           sudo npm install -g snyk
           snyk test --all-projects
-        env:
-          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
